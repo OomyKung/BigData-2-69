@@ -1,0 +1,601 @@
+TransactionID,FirstName,LastName,Gender,CustomerAge,AgeBand,Region,Channel,CustomerSegment,PaymentMethod,PromotionType,ProductCategory,UnitsSold,UnitPrice,DiscountPct,Revenue,Cost,Profit,ProfitMarginPct,AdSpend,WebsiteVisits,ConversionRate,ReturnRate,LoyaltyScore,DaysToShip,SatisfactionLabel,SatisfactionScore,TransactionDate
+1,Laura,Harris,Non-binary,31,25-34,South,Mobile App,Standard,Cash,BOGO,Toys,34,365.24,0.39,7575.08,4112.2,3462.88,45.7,3535.1,34136,0.035,0.155,68.9,12,Dissatisfied,2,2023-04-25
+2,Diana,Davis,Non-binary,44,45-54,Central,In-Store,Wholesale,Credit Card,BOGO,Food & Beverage,49,166.92,0.13,7115.8,4896.36,2219.44,31.2,1661.14,27257,0.118,0.043,22.9,1,Dissatisfied,2,2022-08-19
+3,Yara,Garcia,Female,34,65+,East,Mobile App,Wholesale,Bank Transfer,None,Electronics,16,497.57,0.0,7961.12,4455.94,3505.18,44.0,1055.31,32431,0.212,0.126,38.7,6,Very Dissatisfied,1,2022-12-10
+4,Aaron,Wilson,Non-binary,47,18-24,South,In-Store,Budget,Debit Card,Flash Sale,Toys,1,450.44,0.18,369.36,192.33,177.03,47.9,1181.3,12921,0.283,0.048,60.2,8,Very Satisfied,5,2023-06-21
+5,Victor,Taylor,Female,66,25-34,West,In-Store,Premium,PayPal,BOGO,Books,34,54.8,0.09,1695.51,862.39,833.12,49.1,1973.56,33868,0.299,0.064,70.3,13,Very Dissatisfied,1,2022-02-16
+6,Aaron,Martinez,Male,23,55-64,Central,Catalogue,Premium,Credit Card,Discount,Health,41,309.4,0.04,12177.98,7321.91,4856.07,39.9,1219.45,38368,0.282,0.033,12.5,2,Satisfied,4,2023-09-01
+7,Alice,Brown,Non-binary,59,65+,Central,Online,Premium,Bank Transfer,Discount,Automotive,18,19.32,0.02,340.8,218.32,122.48,35.9,3143.24,40723,0.26,0.116,19.0,3,Neutral,3,2023-04-30
+8,Tina,Davis,Non-binary,18,45-54,East,Catalogue,Wholesale,Debit Card,Loyalty Points,Beauty,14,84.39,0.16,992.43,670.67,321.76,32.4,1815.57,45098,0.015,0.067,77.3,13,Dissatisfied,2,2023-06-04
+9,Kevin,Smith,Non-binary,24,18-24,North,In-Store,Wholesale,Bank Transfer,Loyalty Points,Books,33,173.29,0.39,3488.33,2551.51,936.82,26.9,1315.61,48142,0.064,0.121,82.7,14,Dissatisfied,2,2023-03-18
+10,Laura,Martin,Female,29,45-54,South,In-Store,Premium,PayPal,BOGO,Clothing,28,472.45,0.25,9921.45,4940.93,4980.52,50.2,3862.81,7914,0.134,0.127,50.5,2,Satisfied,4,2022-02-25
+11,George,Lewis,Non-binary,18,55-64,North,Mobile App,Standard,Credit Card,BOGO,Books,38,58.49,0.04,2133.72,1343.08,790.64,37.1,3506.71,28545,0.2,0.153,51.4,4,Satisfied,4,2023-01-22
+12,Dana,Anderson,Non-binary,33,25-34,Central,Catalogue,Wholesale,Bank Transfer,Discount,Automotive,18,297.77,0.18,4395.09,2124.65,2270.44,51.7,2020.77,18559,0.118,0.104,82.3,13,Very Dissatisfied,1,2023-01-02
+13,Bob,Taylor,Female,26,65+,West,Catalogue,Budget,PayPal,Discount,Home & Garden,25,414.47,0.08,9532.81,5472.47,4060.34,42.6,716.29,20830,0.107,0.108,76.4,9,Very Dissatisfied,1,2022-08-14
+14,Fiona,Thompson,Female,57,65+,Central,Mobile App,Budget,Debit Card,Flash Sale,Toys,24,483.97,0.24,8827.61,4965.81,3861.8,43.7,367.18,47463,0.317,0.02,32.4,13,Neutral,3,2022-03-19
+15,Wendy,Thompson,Female,59,25-34,East,Online,Budget,Bank Transfer,Discount,Health,18,39.32,0.05,672.37,422.21,250.16,37.2,695.13,25352,0.276,0.118,9.8,13,Satisfied,4,2023-08-22
+16,Kevin,Thomas,Male,50,35-44,South,Mobile App,Standard,Cash,None,Home & Garden,36,412.64,0.0,14855.04,7735.78,7119.26,47.9,3032.68,25133,0.057,0.053,79.9,5,Dissatisfied,2,2022-08-12
+17,Ivan,Smith,Non-binary,47,65+,South,Catalogue,Standard,Debit Card,Discount,Automotive,41,310.24,0.04,12211.05,7047.18,5163.87,42.3,2130.96,31248,0.063,0.143,34.8,8,Satisfied,4,2023-11-25
+18,Quinn,Thompson,Non-binary,38,45-54,West,Online,Budget,Debit Card,Loyalty Points,Health,24,470.03,0.03,10942.3,7342.89,3599.41,32.9,4880.38,17669,0.077,0.088,62.1,3,Neutral,3,2022-04-28
+19,Quinn,Garcia,Female,61,25-34,North,Mobile App,Premium,Credit Card,Loyalty Points,Books,43,320.6,0.13,11993.65,7242.36,4751.29,39.6,1548.25,19324,0.207,0.135,72.7,8,Very Dissatisfied,1,2023-12-31
+20,Zach,Clark,Male,29,55-64,East,Mobile App,Budget,PayPal,None,Home & Garden,17,176.22,0.0,2995.74,1483.71,1512.03,50.5,1780.44,40793,0.117,0.063,93.5,13,Very Dissatisfied,1,2023-04-10
+21,George,Davis,Female,38,18-24,North,In-Store,Premium,Cash,BOGO,Automotive,9,184.83,0.18,1364.05,920.8,443.25,32.5,4534.01,8282,0.126,0.122,0.7,11,Dissatisfied,2,2023-09-02
+22,Paula,White,Non-binary,58,65+,West,Catalogue,Standard,Debit Card,None,Automotive,32,229.16,0.0,7333.12,3786.12,3547.0,48.4,268.88,45903,0.339,0.168,52.6,2,Dissatisfied,2,2022-10-02
+23,Beth,Taylor,Non-binary,63,55-64,East,Mobile App,Premium,PayPal,Loyalty Points,Clothing,42,206.54,0.33,5812.04,3488.3,2323.74,40.0,1323.78,7430,0.016,0.172,71.1,7,Dissatisfied,2,2022-06-17
+24,Hannah,Garcia,Male,40,35-44,South,Online,Premium,PayPal,None,Food & Beverage,34,140.41,0.0,4773.94,2257.01,2516.93,52.7,4828.62,2818,0.095,0.18,8.3,6,Satisfied,4,2023-07-27
+25,Oscar,Walker,Non-binary,33,55-64,North,Mobile App,Budget,Credit Card,Flash Sale,Food & Beverage,49,125.18,0.01,6072.48,4138.08,1934.4,31.9,3828.03,23187,0.101,0.001,36.7,1,Dissatisfied,2,2022-05-29
+26,Alice,Lee,Non-binary,57,18-24,East,Online,Premium,Cash,None,Home & Garden,11,316.64,0.0,3483.04,1786.77,1696.27,48.7,3521.63,15250,0.17,0.082,58.1,13,Satisfied,4,2023-11-01
+27,Ethan,Thompson,Female,61,65+,Central,Catalogue,Budget,Debit Card,Discount,Books,2,349.17,0.4,419.0,204.74,214.26,51.1,2092.11,15794,0.242,0.08,15.8,7,Satisfied,4,2023-04-01
+28,Carlos,Jackson,Female,64,18-24,North,Mobile App,Budget,Bank Transfer,Discount,Health,32,65.72,0.08,1934.8,1173.71,761.09,39.3,4045.84,6999,0.216,0.08,76.7,10,Neutral,3,2023-02-24
+29,Tina,Harris,Male,35,25-34,West,Mobile App,Budget,Bank Transfer,Flash Sale,Toys,2,257.21,0.3,360.09,201.62,158.47,44.0,1562.83,10771,0.245,0.179,23.1,10,Satisfied,4,2023-10-24
+30,Cole,Anderson,Female,46,65+,West,Catalogue,Budget,Bank Transfer,None,Health,22,469.93,0.0,10338.46,7638.48,2699.98,26.1,1044.68,31329,0.337,0.129,42.7,2,Very Dissatisfied,1,2022-05-30
+31,Ethan,Martinez,Non-binary,65,35-44,Central,Catalogue,Budget,PayPal,Flash Sale,Toys,6,272.52,0.25,1226.34,563.65,662.69,54.0,3428.26,44303,0.084,0.161,16.4,2,Very Satisfied,5,2022-09-21
+32,Hannah,White,Female,24,25-34,South,Mobile App,Budget,PayPal,BOGO,Books,29,44.08,0.29,907.61,420.23,487.38,53.7,2099.68,11110,0.243,0.169,59.3,11,Dissatisfied,2,2022-08-01
+33,Hannah,Walker,Non-binary,42,18-24,South,Online,Premium,PayPal,None,Clothing,39,259.67,0.0,10127.13,5141.48,4985.65,49.2,1043.65,20087,0.259,0.169,76.6,5,Very Dissatisfied,1,2022-01-30
+34,Ethan,Lee,Non-binary,51,25-34,Central,Catalogue,Budget,PayPal,Loyalty Points,Clothing,19,373.69,0.27,5183.08,3674.03,1509.05,29.1,3383.11,14784,0.221,0.186,85.7,7,Dissatisfied,2,2022-06-21
+35,Diana,Lewis,Male,35,18-24,South,In-Store,Wholesale,Credit Card,Discount,Beauty,44,303.26,0.2,10674.75,6935.43,3739.32,35.0,2135.94,14224,0.027,0.129,21.7,6,Neutral,3,2023-04-03
+36,Yara,Thompson,Male,45,45-54,South,Online,Standard,Credit Card,Flash Sale,Health,34,433.95,0.07,13721.5,8326.72,5394.78,39.3,320.09,2559,0.163,0.082,39.4,2,Neutral,3,2022-06-26
+37,Paula,Garcia,Non-binary,62,55-64,Central,Mobile App,Standard,Bank Transfer,None,Beauty,2,193.33,0.0,386.66,195.09,191.57,49.5,1913.92,9176,0.031,0.176,90.0,10,Neutral,3,2022-03-23
+38,Nina,Jackson,Female,57,35-44,South,Mobile App,Standard,PayPal,None,Home & Garden,40,30.28,0.0,1211.2,646.38,564.82,46.6,2478.76,3663,0.307,0.104,24.1,8,Dissatisfied,2,2022-07-05
+39,Zach,Walker,Male,20,45-54,Central,Online,Premium,Credit Card,None,Health,20,388.15,0.0,7763.0,5366.76,2396.24,30.9,3050.28,3992,0.27,0.101,53.8,4,Very Satisfied,5,2023-08-08
+40,Ivan,Lee,Male,67,18-24,North,Online,Premium,PayPal,None,Books,43,58.61,0.0,2520.23,1765.15,755.08,30.0,4141.26,28156,0.181,0.176,60.4,14,Dissatisfied,2,2022-02-14
+41,Yara,White,Non-binary,37,25-34,West,Catalogue,Premium,Cash,Loyalty Points,Toys,12,252.23,0.39,1846.32,1144.32,702.0,38.0,1048.1,13927,0.026,0.1,39.4,1,Satisfied,4,2023-04-01
+42,George,Martin,Female,46,25-34,North,Catalogue,Premium,Credit Card,BOGO,Beauty,2,67.35,0.28,96.98,58.9,38.08,39.3,1032.74,26140,0.101,0.186,20.9,4,Neutral,3,2023-05-12
+43,Hannah,Wilson,Non-binary,28,18-24,North,Online,Wholesale,Bank Transfer,None,Electronics,17,217.64,0.0,3699.88,2204.22,1495.66,40.4,2207.82,3515,0.284,0.09,59.7,10,Dissatisfied,2,2023-04-24
+44,Kevin,Lee,Male,56,18-24,Central,Online,Wholesale,Cash,Discount,Beauty,21,487.46,0.22,7984.59,5923.23,2061.36,25.8,4207.66,19364,0.146,0.128,72.4,2,Dissatisfied,2,2022-11-16
+45,Laura,White,Female,22,65+,North,Mobile App,Wholesale,Cash,None,Toys,4,47.66,0.0,190.64,141.72,48.92,25.7,3838.09,24579,0.173,0.042,8.2,1,Dissatisfied,2,2022-12-23
+46,Diana,Jackson,Male,24,65+,Central,In-Store,Premium,Credit Card,None,Beauty,2,289.97,0.0,579.94,294.11,285.83,49.3,1424.92,18155,0.015,0.085,65.8,9,Very Satisfied,5,2023-03-22
+47,Carlos,Johnson,Non-binary,23,18-24,East,Mobile App,Standard,Cash,Loyalty Points,Toys,31,395.75,0.18,10059.97,5040.57,5019.4,49.9,3387.66,11921,0.311,0.035,35.9,4,Dissatisfied,2,2023-01-26
+48,Ivan,Jackson,Female,65,35-44,North,Catalogue,Premium,Cash,None,Electronics,45,113.03,0.0,5086.35,3274.58,1811.77,35.6,3302.68,9902,0.014,0.147,13.8,5,Dissatisfied,2,2023-06-14
+49,Victor,Wilson,Non-binary,20,35-44,East,Catalogue,Wholesale,Bank Transfer,Flash Sale,Sports,6,267.34,0.01,1588.0,854.55,733.45,46.2,2664.36,5088,0.048,0.062,63.2,10,Satisfied,4,2023-09-17
+50,Kevin,Clark,Male,45,45-54,East,In-Store,Premium,PayPal,None,Books,36,359.65,0.0,12947.4,7144.49,5802.91,44.8,2268.91,9562,0.285,0.197,94.2,7,Very Satisfied,5,2023-01-26
+51,Aaron,Thomas,Male,27,65+,East,Online,Wholesale,Debit Card,BOGO,Toys,24,396.42,0.06,8943.24,5604.76,3338.48,37.3,3717.9,41389,0.088,0.172,62.7,12,Satisfied,4,2022-01-11
+52,Bob,Martin,Female,41,35-44,South,Online,Budget,Debit Card,Discount,Toys,32,276.32,0.28,6366.41,3613.66,2752.75,43.2,788.97,16208,0.349,0.002,57.1,5,Neutral,3,2022-02-25
+53,Wendy,Wilson,Female,70,35-44,East,Mobile App,Budget,Debit Card,Discount,Health,31,327.5,0.24,7715.9,3658.72,4057.18,52.6,557.43,6377,0.134,0.067,74.7,2,Satisfied,4,2023-01-07
+54,Tina,Walker,Male,60,55-64,South,Catalogue,Wholesale,Bank Transfer,None,Sports,6,295.55,0.0,1773.3,1233.15,540.15,30.5,3486.89,20926,0.236,0.043,85.2,2,Very Dissatisfied,1,2022-07-10
+55,Cole,Thomas,Female,60,18-24,North,Catalogue,Budget,Credit Card,None,Books,45,361.3,0.0,16258.5,8697.98,7560.52,46.5,419.53,2534,0.038,0.023,4.3,14,Satisfied,4,2022-04-04
+56,Hannah,Davis,Male,34,35-44,North,Catalogue,Wholesale,Debit Card,Flash Sale,Food & Beverage,20,37.89,0.12,666.86,432.94,233.92,35.1,3275.64,49444,0.139,0.14,8.2,1,Very Satisfied,5,2022-12-14
+57,Victor,Davis,Non-binary,54,45-54,North,Mobile App,Premium,Cash,None,Home & Garden,41,268.9,0.0,11024.9,8159.35,2865.55,26.0,245.12,17410,0.221,0.198,95.9,7,Neutral,3,2023-09-09
+58,Wendy,Davis,Non-binary,34,55-64,Central,In-Store,Budget,Bank Transfer,None,Electronics,28,311.42,0.0,8719.76,5123.16,3596.6,41.2,2811.1,9658,0.184,0.068,81.7,4,Dissatisfied,2,2023-07-26
+59,Wendy,Brown,Non-binary,30,18-24,South,Catalogue,Budget,Bank Transfer,Loyalty Points,Clothing,26,413.52,0.11,9568.85,6986.28,2582.57,27.0,786.54,16128,0.2,0.06,59.5,7,Very Satisfied,5,2023-11-08
+60,Mike,Wilson,Non-binary,33,25-34,West,In-Store,Premium,Debit Card,None,Electronics,45,319.74,0.0,14388.3,6890.57,7497.73,52.1,2394.5,18274,0.033,0.067,47.2,7,Satisfied,4,2023-09-13
+61,Sam,Martin,Male,43,18-24,South,Mobile App,Budget,Bank Transfer,None,Home & Garden,5,458.31,0.0,2291.55,1606.73,684.82,29.9,2810.16,49176,0.067,0.187,65.4,14,Very Dissatisfied,1,2022-04-16
+62,Beth,Thomas,Female,32,35-44,South,In-Store,Wholesale,PayPal,Discount,Health,35,98.57,0.39,2104.47,1038.9,1065.57,50.6,4272.13,25050,0.238,0.194,25.2,1,Very Satisfied,5,2023-10-06
+63,Uma,Johnson,Non-binary,56,45-54,East,In-Store,Budget,Credit Card,None,Toys,7,90.18,0.0,631.26,314.8,316.46,50.1,123.45,10683,0.15,0.168,17.6,10,Satisfied,4,2023-08-26
+64,Victor,Clark,Non-binary,68,18-24,North,Mobile App,Budget,PayPal,Flash Sale,Sports,6,477.42,0.27,2091.1,1215.35,875.75,41.9,4504.78,7334,0.15,0.121,79.5,6,Very Dissatisfied,1,2022-04-26
+65,Ethan,Garcia,Non-binary,27,18-24,South,Catalogue,Wholesale,Cash,None,Toys,49,387.28,0.0,18976.72,8639.19,10337.53,54.5,299.65,7742,0.316,0.193,38.8,11,Satisfied,4,2022-06-19
+66,Diana,Martinez,Non-binary,37,25-34,East,Online,Wholesale,Debit Card,Discount,Beauty,10,413.96,0.28,2980.51,1351.26,1629.25,54.7,4580.2,31200,0.167,0.077,7.9,12,Very Dissatisfied,1,2023-01-20
+67,Mike,Lewis,Female,25,65+,Central,Catalogue,Premium,Debit Card,Flash Sale,Health,7,297.7,0.22,1625.44,1008.54,616.9,38.0,3198.25,13717,0.199,0.194,10.7,12,Satisfied,4,2023-09-21
+68,Nina,Davis,Male,54,35-44,Central,In-Store,Premium,Bank Transfer,Discount,Clothing,19,350.2,0.09,6054.96,3800.04,2254.92,37.2,3548.88,43581,0.043,0.083,56.2,12,Neutral,3,2023-02-10
+69,Beth,Martin,Non-binary,54,18-24,South,In-Store,Premium,Credit Card,Loyalty Points,Books,20,483.2,0.38,5991.68,3042.93,2948.75,49.2,4012.42,19391,0.05,0.143,98.4,12,Satisfied,4,2022-12-14
+70,Xavier,Walker,Female,62,35-44,West,In-Store,Wholesale,PayPal,None,Electronics,14,356.56,0.0,4991.84,2963.05,2028.79,40.6,3403.4,37538,0.099,0.065,65.0,13,Very Satisfied,5,2023-01-22
+71,Zach,Johnson,Non-binary,32,18-24,North,In-Store,Standard,Cash,Loyalty Points,Health,11,184.28,0.39,1236.52,663.23,573.29,46.4,479.95,31715,0.019,0.116,7.7,13,Satisfied,4,2023-04-07
+72,Yara,Garcia,Female,46,18-24,Central,Catalogue,Wholesale,Credit Card,BOGO,Electronics,13,254.42,0.07,3075.94,1451.41,1624.53,52.8,3118.06,30460,0.025,0.055,27.4,12,Neutral,3,2022-01-05
+73,Quinn,Anderson,Female,27,35-44,West,Online,Premium,Cash,Flash Sale,Beauty,47,278.54,0.16,10996.76,5961.72,5035.04,45.8,4273.7,28038,0.089,0.08,86.4,8,Satisfied,4,2023-06-12
+74,Rachel,Walker,Non-binary,68,65+,East,In-Store,Budget,Credit Card,Discount,Toys,36,68.76,0.33,1658.49,1017.84,640.65,38.6,1206.4,43224,0.275,0.148,85.9,7,Very Dissatisfied,1,2022-06-24
+75,Yara,Jackson,Non-binary,33,65+,North,Online,Budget,Credit Card,BOGO,Toys,10,7.12,0.23,54.82,35.0,19.82,36.2,2091.9,8397,0.322,0.07,30.7,7,Satisfied,4,2022-12-09
+76,Diana,Wilson,Male,27,65+,Central,Catalogue,Standard,Debit Card,Loyalty Points,Clothing,36,83.83,0.07,2806.63,2001.98,804.65,28.7,3376.35,5078,0.143,0.097,43.7,1,Dissatisfied,2,2023-11-10
+77,Laura,Brown,Female,52,45-54,South,Mobile App,Standard,Bank Transfer,BOGO,Electronics,17,422.94,0.16,6039.58,3680.56,2359.02,39.1,2478.61,13417,0.025,0.133,71.7,12,Very Satisfied,5,2023-10-04
+78,Aaron,Taylor,Male,66,45-54,East,Catalogue,Standard,Bank Transfer,Flash Sale,Automotive,4,353.98,0.32,962.83,696.49,266.34,27.7,2050.45,8870,0.249,0.148,42.1,10,Very Satisfied,5,2023-10-19
+79,Wendy,Jackson,Male,65,35-44,North,Online,Premium,Credit Card,Flash Sale,Beauty,16,42.57,0.31,469.97,220.38,249.59,53.1,2838.72,25782,0.044,0.092,14.3,4,Very Dissatisfied,1,2022-03-15
+80,Carlos,Martin,Male,64,18-24,Central,Mobile App,Wholesale,Cash,Loyalty Points,Toys,21,230.91,0.07,4509.67,2186.6,2323.07,51.5,2004.38,4741,0.342,0.141,27.0,3,Neutral,3,2022-06-08
+81,Kevin,Taylor,Non-binary,34,55-64,South,Online,Wholesale,Credit Card,Flash Sale,Books,45,316.09,0.04,13655.09,6451.17,7203.92,52.8,2354.71,1861,0.194,0.076,85.6,14,Dissatisfied,2,2022-12-18
+82,Fiona,White,Male,66,55-64,Central,Catalogue,Wholesale,PayPal,Flash Sale,Toys,38,283.77,0.31,7440.45,5528.92,1911.53,25.7,4294.44,32516,0.092,0.044,52.0,13,Satisfied,4,2023-05-08
+83,Quinn,Clark,Non-binary,56,25-34,West,Catalogue,Wholesale,Bank Transfer,Flash Sale,Electronics,42,42.33,0.07,1653.41,963.04,690.37,41.8,516.01,18649,0.033,0.166,78.3,6,Dissatisfied,2,2022-03-21
+84,Paula,Smith,Female,50,45-54,North,Online,Budget,Credit Card,Loyalty Points,Toys,36,173.19,0.05,5923.1,4425.84,1497.26,25.3,741.49,41467,0.291,0.115,35.2,2,Satisfied,4,2022-12-26
+85,Kevin,Walker,Male,55,35-44,Central,In-Store,Wholesale,Debit Card,Flash Sale,Electronics,1,7.27,0.02,7.12,3.88,3.24,45.5,4998.88,30440,0.342,0.098,92.4,10,Very Dissatisfied,1,2023-08-03
+86,Tina,Wilson,Non-binary,25,55-64,South,Mobile App,Standard,Bank Transfer,Discount,Health,31,433.94,0.03,13048.58,6960.63,6087.95,46.7,3396.53,42789,0.077,0.029,70.8,3,Dissatisfied,2,2022-04-15
+87,Xavier,Wilson,Female,56,18-24,East,Mobile App,Wholesale,Credit Card,BOGO,Sports,17,262.79,0.09,4065.36,2009.27,2056.09,50.6,2445.18,38692,0.152,0.02,9.1,4,Satisfied,4,2023-09-29
+88,Tina,Jackson,Non-binary,35,55-64,East,Mobile App,Wholesale,Debit Card,Loyalty Points,Electronics,32,486.45,0.35,10118.16,5551.26,4566.9,45.1,274.71,42274,0.092,0.022,90.8,5,Dissatisfied,2,2023-06-28
+89,Oscar,Wilson,Non-binary,34,35-44,Central,In-Store,Budget,Bank Transfer,Flash Sale,Books,5,302.74,0.07,1407.74,932.41,475.33,33.8,2628.21,39793,0.226,0.166,65.3,1,Very Dissatisfied,1,2022-03-15
+90,Ethan,Johnson,Female,31,35-44,West,In-Store,Wholesale,PayPal,None,Home & Garden,42,440.84,0.0,18515.28,9492.37,9022.91,48.7,4724.89,9554,0.125,0.089,77.8,4,Very Satisfied,5,2023-04-12
+91,Oscar,White,Male,31,35-44,East,Online,Standard,PayPal,None,Books,49,420.82,0.0,20620.18,10389.27,10230.91,49.6,2662.02,46167,0.04,0.174,22.9,8,Dissatisfied,2,2022-09-08
+92,Aaron,Martin,Female,21,25-34,South,In-Store,Standard,Cash,Discount,Beauty,27,364.87,0.03,9555.95,5576.74,3979.21,41.6,803.24,38312,0.128,0.103,40.0,5,Very Satisfied,5,2023-02-15
+93,Zach,Lewis,Female,31,25-34,East,In-Store,Wholesale,PayPal,BOGO,Books,26,310.7,0.19,6543.34,4839.69,1703.65,26.0,2405.49,12947,0.022,0.165,8.1,6,Neutral,3,2022-01-21
+94,Yara,Lee,Male,65,65+,Central,Mobile App,Standard,Credit Card,Flash Sale,Beauty,16,219.36,0.33,2351.54,1352.24,999.3,42.5,4199.08,30883,0.039,0.119,13.1,9,Neutral,3,2022-07-04
+95,Diana,Taylor,Non-binary,21,55-64,South,In-Store,Standard,Cash,Discount,Sports,7,418.99,0.31,2023.72,1055.86,967.86,47.8,4245.86,46966,0.079,0.042,1.5,4,Neutral,3,2022-07-10
+96,Diana,Martinez,Female,45,25-34,South,Online,Standard,PayPal,Discount,Electronics,35,466.89,0.28,11765.63,8402.8,3362.83,28.6,4955.49,28197,0.2,0.162,42.3,2,Very Dissatisfied,1,2023-10-29
+97,Xavier,Johnson,Non-binary,47,55-64,North,Mobile App,Premium,Bank Transfer,Loyalty Points,Toys,14,98.34,0.27,1005.03,509.96,495.07,49.3,924.85,40202,0.071,0.057,74.9,14,Satisfied,4,2023-10-25
+98,Fiona,Jackson,Non-binary,19,35-44,Central,In-Store,Budget,Bank Transfer,None,Home & Garden,42,438.48,0.0,18416.16,8389.86,10026.3,54.4,1872.47,7990,0.283,0.128,53.7,7,Very Satisfied,5,2023-03-16
+99,Cole,Brown,Non-binary,61,35-44,East,Mobile App,Standard,Credit Card,Discount,Clothing,10,218.7,0.07,2033.91,1322.92,710.99,35.0,2588.06,17106,0.043,0.024,81.7,11,Satisfied,4,2022-09-07
+100,Yara,Jackson,Non-binary,21,45-54,Central,In-Store,Wholesale,Bank Transfer,Flash Sale,Sports,28,425.23,0.39,7262.93,4583.05,2679.88,36.9,498.69,42562,0.271,0.123,25.4,14,Very Satisfied,5,2023-03-25
+101,Wendy,Jackson,Male,33,18-24,East,In-Store,Premium,Debit Card,Discount,Food & Beverage,40,213.67,0.1,7692.12,5090.0,2602.12,33.8,1732.56,35108,0.232,0.155,3.6,9,Very Satisfied,5,2022-11-15
+102,Diana,Anderson,Male,24,25-34,East,In-Store,Premium,Credit Card,Loyalty Points,Toys,43,399.08,0.35,11154.29,6447.76,4706.53,42.2,4519.22,26921,0.283,0.105,36.1,1,Very Satisfied,5,2022-12-22
+103,Aaron,Taylor,Non-binary,63,55-64,Central,Online,Premium,PayPal,Discount,Electronics,17,428.48,0.14,6264.38,3804.94,2459.44,39.3,3205.02,17726,0.056,0.108,43.2,6,Dissatisfied,2,2022-11-15
+104,Oscar,Garcia,Male,25,35-44,Central,In-Store,Budget,Debit Card,Flash Sale,Clothing,9,100.63,0.31,624.91,399.47,225.44,36.1,1254.64,41802,0.056,0.178,14.6,3,Neutral,3,2023-01-16
+105,Ethan,Robinson,Female,23,35-44,East,Online,Wholesale,Cash,Loyalty Points,Home & Garden,24,130.92,0.01,3110.66,1686.88,1423.78,45.8,3785.28,24957,0.028,0.154,63.8,9,Dissatisfied,2,2023-09-15
+106,Xavier,Davis,Non-binary,55,55-64,South,Online,Budget,PayPal,None,Beauty,9,254.35,0.0,2289.15,1138.22,1150.93,50.3,743.25,46246,0.026,0.112,23.3,5,Neutral,3,2022-11-15
+107,Bob,Smith,Male,46,45-54,North,Online,Budget,Bank Transfer,Flash Sale,Beauty,42,80.12,0.14,2893.93,2120.62,773.31,26.7,1238.05,14682,0.068,0.081,79.3,8,Dissatisfied,2,2022-02-28
+108,Uma,Walker,Male,22,25-34,South,Catalogue,Budget,Debit Card,None,Clothing,45,109.52,0.0,4928.4,3464.85,1463.55,29.7,2748.05,9711,0.027,0.188,92.6,2,Very Satisfied,5,2022-08-15
+109,Dana,Walker,Non-binary,54,18-24,West,Mobile App,Wholesale,PayPal,Flash Sale,Clothing,43,415.94,0.05,16991.15,11418.84,5572.31,32.8,4862.2,18037,0.186,0.001,68.4,2,Very Dissatisfied,1,2022-11-24
+110,Dana,Wilson,Male,37,45-54,Central,Online,Premium,Bank Transfer,Flash Sale,Automotive,36,280.68,0.25,7578.36,5493.32,2085.04,27.5,3720.4,46247,0.345,0.064,96.8,10,Dissatisfied,2,2023-11-02
+111,Ethan,Brown,Non-binary,68,18-24,Central,Catalogue,Wholesale,Debit Card,Flash Sale,Clothing,27,20.45,0.31,380.98,218.8,162.18,42.6,4465.65,10048,0.168,0.147,89.5,1,Very Dissatisfied,1,2022-04-05
+112,Diana,Jackson,Female,30,18-24,Central,Catalogue,Standard,PayPal,BOGO,Food & Beverage,26,421.32,0.1,9858.89,5460.89,4398.0,44.6,4237.63,8722,0.111,0.176,84.0,4,Neutral,3,2023-10-22
+113,Diana,Martinez,Male,61,45-54,North,Online,Budget,Cash,Discount,Automotive,22,328.49,0.13,6287.3,4662.78,1624.52,25.8,239.35,20013,0.05,0.058,11.2,8,Neutral,3,2023-12-30
+114,Uma,Taylor,Male,61,45-54,South,Catalogue,Standard,Cash,None,Electronics,10,430.91,0.0,4309.1,2108.05,2201.05,51.1,669.87,20920,0.045,0.181,52.1,1,Very Satisfied,5,2022-05-23
+115,Yara,Garcia,Non-binary,22,18-24,Central,Mobile App,Premium,Debit Card,None,Beauty,42,257.13,0.0,10799.46,8020.84,2778.62,25.7,1058.06,14262,0.277,0.149,89.1,6,Satisfied,4,2022-03-29
+116,Alice,Davis,Female,34,55-64,West,Mobile App,Standard,Cash,Loyalty Points,Food & Beverage,11,466.79,0.11,4569.87,2271.26,2298.61,50.3,2940.8,22365,0.014,0.107,12.8,6,Satisfied,4,2023-06-22
+117,Wendy,Taylor,Non-binary,66,45-54,East,Online,Premium,Bank Transfer,Loyalty Points,Home & Garden,17,442.91,0.37,4743.57,3441.46,1302.11,27.5,1180.41,27210,0.284,0.112,81.9,12,Neutral,3,2022-01-19
+118,Beth,Thomas,Female,64,65+,North,Catalogue,Standard,Bank Transfer,BOGO,Food & Beverage,15,372.13,0.08,5135.39,3812.98,1322.41,25.8,3228.76,47435,0.077,0.036,96.3,7,Dissatisfied,2,2023-01-21
+119,Diana,Lee,Male,44,45-54,South,Mobile App,Premium,Credit Card,None,Automotive,49,482.64,0.0,23649.36,17618.74,6030.62,25.5,571.22,31516,0.061,0.175,97.4,7,Neutral,3,2023-04-12
+120,Hannah,Taylor,Female,38,65+,South,Online,Standard,Cash,Discount,Health,43,199.9,0.11,7650.17,4186.07,3464.1,45.3,4957.81,31571,0.051,0.11,48.9,5,Satisfied,4,2023-11-15
+121,Carlos,Brown,Male,66,55-64,North,Mobile App,Budget,Credit Card,Flash Sale,Toys,20,248.3,0.09,4519.06,2796.94,1722.12,38.1,1563.93,44127,0.282,0.115,59.0,7,Satisfied,4,2023-08-26
+122,Uma,Robinson,Non-binary,66,65+,West,Mobile App,Budget,Bank Transfer,Flash Sale,Electronics,39,69.18,0.36,1726.73,886.49,840.24,48.7,4064.84,25652,0.244,0.024,66.5,13,Dissatisfied,2,2022-06-11
+123,Xavier,Jackson,Female,19,65+,Central,Catalogue,Standard,Credit Card,Loyalty Points,Toys,14,71.37,0.09,909.25,478.35,430.9,47.4,94.7,17773,0.336,0.095,34.4,8,Neutral,3,2022-02-01
+124,Alice,Martin,Male,32,45-54,South,Catalogue,Premium,Debit Card,BOGO,Home & Garden,21,253.97,0.33,3573.36,2679.47,893.89,25.0,3798.89,3542,0.237,0.006,96.0,6,Dissatisfied,2,2023-11-27
+125,Wendy,Harris,Male,62,18-24,North,In-Store,Standard,Credit Card,Flash Sale,Automotive,49,65.71,0.07,2994.4,1390.91,1603.49,53.5,3772.24,16696,0.054,0.108,47.2,9,Neutral,3,2022-07-11
+126,Aaron,Davis,Non-binary,56,25-34,East,In-Store,Wholesale,Credit Card,None,Automotive,42,365.78,0.0,15362.76,7525.97,7836.79,51.0,4974.42,5182,0.035,0.114,3.5,2,Very Satisfied,5,2022-11-23
+127,Mike,Thompson,Female,67,18-24,East,In-Store,Wholesale,Debit Card,None,Automotive,27,87.64,0.0,2366.28,1707.95,658.33,27.8,413.09,18848,0.349,0.039,34.1,10,Very Satisfied,5,2023-07-03
+128,Paula,Anderson,Female,64,35-44,Central,Mobile App,Standard,PayPal,BOGO,Health,13,331.75,0.23,3320.82,1713.71,1607.11,48.4,2808.4,21196,0.205,0.193,89.5,5,Satisfied,4,2023-08-02
+129,Ethan,Taylor,Non-binary,33,25-34,Central,In-Store,Premium,Credit Card,Discount,Electronics,16,498.83,0.31,5507.08,3757.7,1749.38,31.8,852.77,45734,0.148,0.049,87.0,3,Satisfied,4,2023-08-23
+130,Cole,Johnson,Non-binary,68,18-24,Central,Online,Premium,Debit Card,Loyalty Points,Sports,6,188.4,0.14,972.14,618.44,353.7,36.4,920.3,26929,0.138,0.136,27.5,14,Dissatisfied,2,2023-05-09
+131,Sam,Lee,Non-binary,55,35-44,East,In-Store,Wholesale,Cash,BOGO,Home & Garden,50,38.25,0.31,1319.62,671.14,648.48,49.1,1014.31,13094,0.164,0.119,21.2,1,Very Dissatisfied,1,2022-04-08
+132,Ivan,Lee,Male,62,45-54,West,Online,Standard,Bank Transfer,None,Toys,48,450.13,0.0,21606.24,11543.09,10063.15,46.6,4313.49,43498,0.309,0.044,36.5,5,Dissatisfied,2,2023-05-06
+133,Dana,Thompson,Male,55,65+,East,Online,Standard,Credit Card,BOGO,Automotive,6,471.73,0.1,2547.34,1680.26,867.08,34.0,3245.03,36077,0.066,0.003,99.0,14,Very Dissatisfied,1,2023-05-02
+134,Beth,Robinson,Male,57,65+,South,Online,Wholesale,Credit Card,BOGO,Beauty,31,250.42,0.05,7374.87,4949.39,2425.48,32.9,2538.23,25446,0.019,0.086,27.6,10,Neutral,3,2023-06-27
+135,Hannah,Johnson,Female,46,55-64,South,Catalogue,Standard,Debit Card,Flash Sale,Electronics,45,258.87,0.38,7222.47,5364.4,1858.07,25.7,2542.43,10720,0.12,0.124,57.0,12,Dissatisfied,2,2022-10-19
+136,Tina,Wilson,Female,29,55-64,West,In-Store,Standard,PayPal,Loyalty Points,Home & Garden,24,117.72,0.3,1977.7,1392.63,585.07,29.6,2745.04,7844,0.346,0.123,27.7,14,Dissatisfied,2,2023-11-18
+137,Quinn,Jackson,Male,36,55-64,West,In-Store,Budget,Cash,Flash Sale,Books,42,269.78,0.05,10764.22,7616.2,3148.02,29.2,4607.0,30903,0.012,0.036,17.1,11,Very Dissatisfied,1,2023-06-09
+138,Cole,Thompson,Non-binary,59,65+,South,Catalogue,Premium,Credit Card,None,Sports,4,361.96,0.0,1447.84,871.97,575.87,39.8,2602.27,33279,0.113,0.17,52.8,9,Very Satisfied,5,2022-08-07
+139,Cole,Johnson,Female,27,55-64,West,Catalogue,Wholesale,Bank Transfer,BOGO,Books,21,263.64,0.31,3820.14,2635.69,1184.45,31.0,1724.76,8949,0.293,0.026,88.3,12,Satisfied,4,2022-05-12
+140,Ethan,Martin,Female,48,45-54,East,Catalogue,Wholesale,Cash,None,Sports,45,173.68,0.0,7815.6,4506.07,3309.53,42.3,4377.66,13136,0.235,0.002,86.2,4,Neutral,3,2023-11-01
+141,Fiona,Smith,Female,62,35-44,Central,Mobile App,Wholesale,PayPal,Discount,Health,13,430.79,0.04,5376.26,2428.48,2947.78,54.8,1948.33,25141,0.226,0.152,46.1,2,Very Dissatisfied,1,2023-11-10
+142,Paula,Martin,Non-binary,29,65+,West,In-Store,Wholesale,Credit Card,Discount,Automotive,50,159.03,0.3,5566.05,2664.62,2901.43,52.1,3990.52,8800,0.179,0.007,47.6,7,Very Satisfied,5,2023-01-23
+143,Xavier,Thompson,Non-binary,27,55-64,North,Catalogue,Standard,Cash,Loyalty Points,Clothing,18,162.67,0.14,2518.13,1279.06,1239.07,49.2,1790.3,8142,0.242,0.013,65.3,1,Very Satisfied,5,2022-05-05
+144,Alice,Smith,Female,58,45-54,East,In-Store,Premium,Cash,None,Food & Beverage,1,488.7,0.0,488.7,263.4,225.3,46.1,320.82,43524,0.193,0.097,87.5,12,Neutral,3,2022-01-08
+145,Kevin,Clark,Male,35,65+,Central,Mobile App,Premium,PayPal,Discount,Automotive,7,219.98,0.09,1401.27,690.65,710.62,50.7,123.12,18323,0.269,0.059,89.9,1,Very Satisfied,5,2023-09-17
+146,Ivan,Clark,Female,49,35-44,South,Online,Wholesale,Credit Card,Discount,Toys,16,320.99,0.12,4519.54,2191.19,2328.35,51.5,862.49,9663,0.218,0.015,69.4,1,Very Dissatisfied,1,2022-01-17
+147,Wendy,Jackson,Male,68,45-54,Central,Catalogue,Budget,Bank Transfer,BOGO,Books,9,496.78,0.23,3442.69,1989.47,1453.22,42.2,2776.27,34434,0.085,0.115,93.6,2,Very Satisfied,5,2022-05-03
+148,Wendy,Garcia,Female,34,45-54,Central,Mobile App,Budget,Bank Transfer,Discount,Health,37,126.98,0.12,4134.47,2464.04,1670.43,40.4,536.73,15442,0.154,0.096,52.4,8,Very Satisfied,5,2022-06-04
+149,Hannah,Brown,Female,32,55-64,North,Catalogue,Standard,Cash,Loyalty Points,Sports,13,421.18,0.33,3668.48,2589.49,1078.99,29.4,665.65,20508,0.08,0.19,32.3,3,Very Dissatisfied,1,2023-01-26
+150,Julia,Martinez,Female,33,45-54,West,Mobile App,Premium,Debit Card,Loyalty Points,Home & Garden,21,385.93,0.12,7131.99,4210.12,2921.87,41.0,3998.75,8989,0.345,0.08,73.2,14,Very Satisfied,5,2022-07-20
+151,Cole,Martin,Non-binary,27,18-24,North,Catalogue,Standard,Bank Transfer,None,Beauty,4,415.07,0.0,1660.28,1044.0,616.28,37.1,3521.2,26691,0.156,0.061,73.4,4,Very Satisfied,5,2023-04-01
+152,Cole,Jackson,Female,37,35-44,West,Catalogue,Premium,PayPal,BOGO,Food & Beverage,37,266.04,0.06,9252.87,6672.26,2580.61,27.9,1959.83,33400,0.213,0.061,64.6,3,Dissatisfied,2,2022-06-29
+153,Aaron,Brown,Male,34,25-34,North,In-Store,Budget,Debit Card,None,Electronics,9,129.93,0.0,1169.37,552.71,616.66,52.7,729.8,8449,0.211,0.071,85.3,14,Dissatisfied,2,2022-10-19
+154,Kevin,Anderson,Male,57,25-34,East,Mobile App,Budget,Debit Card,Discount,Clothing,36,21.21,0.24,580.31,307.59,272.72,47.0,1921.36,4588,0.201,0.078,22.8,10,Satisfied,4,2023-01-31
+155,Quinn,Taylor,Female,32,18-24,South,Online,Wholesale,PayPal,Loyalty Points,Clothing,8,372.86,0.33,1998.53,989.11,1009.42,50.5,2081.48,7655,0.312,0.154,98.8,5,Dissatisfied,2,2023-02-15
+156,Dana,Brown,Female,64,25-34,East,In-Store,Premium,Bank Transfer,Discount,Home & Garden,43,376.78,0.03,15715.49,11707.6,4007.89,25.5,2518.95,6481,0.065,0.014,90.9,10,Dissatisfied,2,2022-05-16
+157,Victor,Robinson,Non-binary,67,35-44,West,In-Store,Wholesale,Credit Card,Flash Sale,Clothing,46,145.64,0.11,5962.5,3682.04,2280.46,38.2,180.7,36321,0.287,0.025,91.6,10,Dissatisfied,2,2022-10-13
+158,Carlos,Walker,Male,54,18-24,West,In-Store,Premium,Debit Card,BOGO,Health,22,257.72,0.2,4535.87,3150.99,1384.88,30.5,1205.21,5398,0.177,0.037,57.0,3,Very Dissatisfied,1,2023-03-04
+159,Aaron,Anderson,Non-binary,62,55-64,East,Online,Budget,Debit Card,None,Beauty,42,335.12,0.0,14075.04,7208.98,6866.06,48.8,2004.31,42511,0.075,0.153,14.8,14,Dissatisfied,2,2023-05-30
+160,Alice,Anderson,Male,36,35-44,South,Online,Wholesale,Credit Card,None,Health,30,349.29,0.0,10478.7,7487.06,2991.64,28.5,809.05,47869,0.241,0.064,39.1,3,Neutral,3,2023-07-21
+161,Beth,Walker,Male,43,18-24,South,Catalogue,Wholesale,PayPal,BOGO,Food & Beverage,25,344.9,0.25,6466.88,4022.46,2444.42,37.8,2177.45,34358,0.135,0.183,17.0,12,Satisfied,4,2022-03-22
+162,Julia,Walker,Female,20,55-64,North,In-Store,Premium,PayPal,Discount,Toys,49,386.25,0.33,12680.59,9444.4,3236.19,25.5,4110.06,13878,0.096,0.062,54.9,6,Dissatisfied,2,2023-01-18
+163,Oscar,Clark,Male,24,35-44,South,Online,Premium,Debit Card,None,Health,31,20.33,0.0,630.23,291.75,338.48,53.7,2976.02,11874,0.23,0.066,74.5,4,Satisfied,4,2023-05-25
+164,Mike,Martin,Non-binary,33,18-24,North,Catalogue,Budget,Cash,None,Books,25,418.34,0.0,10458.5,7555.37,2903.13,27.8,2472.53,9514,0.338,0.13,9.7,11,Dissatisfied,2,2022-02-20
+165,Sam,Garcia,Non-binary,47,45-54,East,Mobile App,Budget,Credit Card,Discount,Home & Garden,20,182.07,0.17,3022.36,2070.0,952.36,31.5,921.51,41298,0.234,0.155,21.9,13,Very Dissatisfied,1,2023-10-27
+166,Quinn,Wilson,Non-binary,59,65+,East,In-Store,Standard,Cash,Flash Sale,Food & Beverage,3,6.67,0.11,17.81,11.06,6.75,37.9,3863.33,35472,0.307,0.177,66.9,6,Very Satisfied,5,2023-03-05
+167,Quinn,Jackson,Non-binary,69,25-34,South,Online,Wholesale,Cash,Loyalty Points,Clothing,38,292.27,0.39,6774.82,4421.89,2352.93,34.7,4935.09,28536,0.328,0.009,16.8,3,Dissatisfied,2,2023-02-24
+168,Laura,Jackson,Male,36,25-34,East,Online,Wholesale,Credit Card,BOGO,Health,40,477.63,0.19,15475.21,10916.49,4558.72,29.5,3674.74,14199,0.062,0.194,67.1,5,Very Dissatisfied,1,2022-04-16
+169,Sam,Lee,Female,18,55-64,East,In-Store,Wholesale,Bank Transfer,Discount,Home & Garden,41,316.6,0.37,8177.78,5046.74,3131.04,38.3,915.28,46253,0.272,0.085,68.4,14,Very Dissatisfied,1,2023-12-07
+170,Hannah,Clark,Non-binary,47,65+,West,Catalogue,Standard,Cash,Flash Sale,Sports,29,172.94,0.01,4965.11,3008.79,1956.32,39.4,3100.91,29773,0.254,0.13,99.2,12,Neutral,3,2022-01-15
+171,Bob,White,Male,65,65+,East,Online,Premium,Debit Card,BOGO,Beauty,7,315.66,0.29,1568.83,1134.25,434.58,27.7,3890.72,8614,0.126,0.087,20.1,6,Neutral,3,2022-02-17
+172,Uma,Thompson,Non-binary,49,45-54,North,Online,Wholesale,PayPal,None,Beauty,5,78.07,0.0,390.35,290.96,99.39,25.5,3020.73,4836,0.235,0.067,44.2,7,Dissatisfied,2,2022-08-02
+173,Xavier,Wilson,Male,24,55-64,Central,In-Store,Premium,PayPal,Discount,Beauty,49,223.54,0.02,10734.39,6431.33,4303.06,40.1,569.43,4039,0.093,0.093,96.1,10,Very Satisfied,5,2022-02-26
+174,Julia,Jackson,Male,35,18-24,Central,Catalogue,Standard,PayPal,Flash Sale,Automotive,18,148.14,0.12,2346.54,1086.39,1260.15,53.7,1005.59,44488,0.335,0.026,81.8,11,Neutral,3,2023-01-25
+175,Aaron,Brown,Non-binary,58,35-44,West,Catalogue,Wholesale,Credit Card,Discount,Books,38,32.99,0.32,852.46,530.74,321.72,37.7,4166.3,26660,0.323,0.176,81.0,14,Very Satisfied,5,2023-06-23
+176,Tina,Robinson,Male,68,65+,South,Online,Premium,Credit Card,Loyalty Points,Books,14,37.09,0.27,379.06,208.02,171.04,45.1,2673.18,47941,0.034,0.067,8.9,1,Satisfied,4,2022-06-13
+177,Beth,Davis,Female,42,35-44,West,Online,Premium,Credit Card,Discount,Books,11,163.56,0.27,1313.39,933.33,380.06,28.9,4880.64,18939,0.121,0.097,4.5,12,Very Dissatisfied,1,2022-03-01
+178,Alice,Walker,Non-binary,67,25-34,North,In-Store,Budget,Bank Transfer,None,Toys,31,46.81,0.0,1451.11,993.97,457.14,31.5,1269.63,5204,0.03,0.164,95.8,8,Satisfied,4,2023-03-30
+179,Xavier,Clark,Non-binary,41,65+,West,Online,Premium,PayPal,Discount,Books,35,124.57,0.1,3923.95,2060.89,1863.06,47.5,3263.69,2141,0.196,0.053,10.9,4,Satisfied,4,2022-09-27
+180,Cole,Martinez,Female,18,55-64,North,Mobile App,Premium,Bank Transfer,None,Sports,16,137.53,0.0,2200.48,1492.24,708.24,32.2,2000.7,17515,0.166,0.141,80.9,5,Satisfied,4,2023-10-19
+181,Beth,Thomas,Male,47,65+,North,Mobile App,Premium,Cash,None,Sports,38,136.8,0.0,5198.4,2671.84,2526.56,48.6,4897.66,27981,0.261,0.038,33.3,13,Dissatisfied,2,2022-04-29
+182,Diana,White,Female,18,35-44,South,Catalogue,Wholesale,Credit Card,BOGO,Automotive,20,154.45,0.32,2100.52,1170.51,930.01,44.3,2644.75,25312,0.244,0.115,68.4,9,Dissatisfied,2,2023-11-02
+183,George,Taylor,Non-binary,21,25-34,East,In-Store,Premium,Cash,None,Books,31,159.13,0.0,4933.03,3393.29,1539.74,31.2,4197.34,18597,0.201,0.009,56.4,1,Dissatisfied,2,2022-10-06
+184,Carlos,Thomas,Non-binary,38,35-44,North,Catalogue,Premium,PayPal,Discount,Clothing,17,478.89,0.0,8141.13,4309.59,3831.54,47.1,418.13,3110,0.305,0.143,55.7,8,Very Satisfied,5,2023-02-14
+185,Tina,Davis,Non-binary,62,45-54,Central,Mobile App,Wholesale,Bank Transfer,None,Beauty,30,110.98,0.0,3329.4,2090.47,1238.93,37.2,2871.67,25046,0.02,0.024,16.2,12,Very Dissatisfied,1,2023-08-28
+186,Zach,Taylor,Female,62,18-24,Central,Catalogue,Wholesale,Bank Transfer,Loyalty Points,Health,8,327.87,0.04,2518.04,1435.98,1082.06,43.0,101.66,7445,0.178,0.192,54.9,3,Dissatisfied,2,2022-11-19
+187,Sam,Anderson,Female,38,18-24,Central,Mobile App,Budget,Credit Card,Discount,Electronics,18,429.03,0.17,6409.71,3115.08,3294.63,51.4,1319.41,43426,0.16,0.175,96.7,6,Dissatisfied,2,2022-03-17
+188,Uma,Clark,Female,40,35-44,South,In-Store,Wholesale,Cash,Discount,Books,47,309.29,0.3,10175.64,7098.22,3077.42,30.2,1021.09,46224,0.152,0.017,52.4,14,Very Dissatisfied,1,2022-11-06
+189,Bob,Martinez,Non-binary,24,65+,West,Online,Budget,Cash,Discount,Electronics,43,232.52,0.02,9798.39,6730.81,3067.58,31.3,2977.4,30603,0.272,0.105,72.9,5,Very Satisfied,5,2022-05-03
+190,Diana,Thompson,Female,21,25-34,West,Catalogue,Wholesale,PayPal,None,Beauty,46,311.61,0.0,14334.06,10292.34,4041.72,28.2,1414.35,19383,0.031,0.102,43.5,6,Satisfied,4,2023-10-31
+191,Aaron,Martin,Non-binary,26,35-44,South,Catalogue,Budget,Debit Card,Flash Sale,Clothing,35,115.54,0.19,3275.56,1762.5,1513.06,46.2,3833.07,47215,0.252,0.023,34.5,14,Neutral,3,2023-10-17
+192,Beth,Harris,Female,61,55-64,North,In-Store,Standard,PayPal,Loyalty Points,Health,7,345.85,0.01,2396.74,1594.22,802.52,33.5,3825.42,33008,0.089,0.13,23.6,10,Satisfied,4,2022-10-01
+193,Rachel,Jackson,Non-binary,35,65+,South,In-Store,Standard,PayPal,Loyalty Points,Electronics,48,145.29,0.03,6764.7,4987.32,1777.38,26.3,404.49,24613,0.33,0.08,15.3,12,Satisfied,4,2022-10-18
+194,Cole,Clark,Male,64,35-44,North,Mobile App,Wholesale,PayPal,Flash Sale,Automotive,38,386.0,0.04,14081.28,8186.29,5894.99,41.9,357.48,28207,0.141,0.133,70.5,10,Dissatisfied,2,2022-10-22
+195,Carlos,Martin,Non-binary,66,65+,East,In-Store,Wholesale,Debit Card,Loyalty Points,Clothing,38,69.49,0.21,2086.09,1387.84,698.25,33.5,538.62,36041,0.325,0.121,15.0,5,Satisfied,4,2022-01-02
+196,Zach,Garcia,Male,57,18-24,North,Online,Standard,Bank Transfer,Discount,Sports,23,166.01,0.24,2901.85,1613.33,1288.52,44.4,3708.31,14520,0.085,0.096,75.0,8,Satisfied,4,2022-07-24
+197,Uma,Johnson,Non-binary,52,65+,East,Catalogue,Wholesale,Cash,Flash Sale,Clothing,18,247.28,0.1,4005.94,2055.91,1950.03,48.7,3223.81,49213,0.249,0.139,45.6,6,Very Satisfied,5,2022-12-06
+198,Laura,Clark,Non-binary,33,65+,South,Mobile App,Budget,Bank Transfer,Discount,Food & Beverage,46,434.37,0.3,13986.71,8648.32,5338.39,38.2,4341.63,43497,0.135,0.041,83.2,2,Very Dissatisfied,1,2023-02-15
+199,Wendy,Jackson,Male,63,35-44,East,Mobile App,Premium,Bank Transfer,BOGO,Sports,18,62.81,0.13,983.6,510.48,473.12,48.1,681.64,36066,0.033,0.191,47.4,13,Very Satisfied,5,2022-07-17
+200,Tina,Brown,Non-binary,26,65+,North,Online,Wholesale,PayPal,Discount,Beauty,35,266.84,0.38,5790.43,3700.09,2090.34,36.1,1749.67,21699,0.18,0.175,80.6,12,Satisfied,4,2023-09-11
+201,Aaron,Clark,Male,23,45-54,North,Catalogue,Budget,Bank Transfer,BOGO,Electronics,39,280.32,0.31,7543.41,4595.89,2947.52,39.1,679.08,26827,0.069,0.105,21.1,10,Satisfied,4,2023-09-02
+202,Kevin,White,Male,24,45-54,North,Online,Wholesale,PayPal,Loyalty Points,Clothing,8,479.31,0.15,3259.31,2262.94,996.37,30.6,1232.2,4686,0.225,0.047,93.4,11,Very Satisfied,5,2023-06-25
+203,Laura,Martin,Female,63,25-34,South,Catalogue,Standard,Bank Transfer,Flash Sale,Clothing,23,125.26,0.2,2304.78,1530.43,774.35,33.6,422.74,34780,0.222,0.03,93.6,8,Neutral,3,2022-04-14
+204,Dana,Davis,Female,25,55-64,Central,Mobile App,Budget,Bank Transfer,Discount,Books,38,447.99,0.35,11065.35,6309.45,4755.9,43.0,4202.08,37496,0.262,0.051,39.4,3,Satisfied,4,2022-05-17
+205,Cole,Jackson,Male,34,55-64,South,In-Store,Premium,PayPal,Flash Sale,Books,29,315.93,0.26,6779.86,4515.68,2264.18,33.4,4541.24,30535,0.121,0.043,58.5,14,Very Satisfied,5,2022-06-11
+206,Yara,Lewis,Male,55,45-54,North,Mobile App,Standard,Debit Card,None,Electronics,12,125.57,0.0,1506.84,689.93,816.91,54.2,4378.86,24866,0.083,0.18,25.6,14,Very Satisfied,5,2022-11-08
+207,Beth,Thomas,Male,55,35-44,North,In-Store,Budget,Credit Card,BOGO,Books,21,84.2,0.02,1732.84,1269.99,462.85,26.7,3514.48,12174,0.106,0.105,7.3,13,Dissatisfied,2,2022-02-26
+208,Quinn,Walker,Male,18,65+,North,In-Store,Premium,Bank Transfer,BOGO,Beauty,18,454.44,0.39,4989.75,3349.45,1640.3,32.9,2986.13,24490,0.083,0.094,39.4,13,Satisfied,4,2022-07-10
+209,Alice,Clark,Male,20,55-64,West,Catalogue,Budget,Cash,BOGO,Automotive,33,438.24,0.04,13883.44,7409.13,6474.31,46.6,3361.58,44779,0.242,0.141,24.8,7,Very Satisfied,5,2023-02-09
+210,Nina,Harris,Male,28,35-44,South,Catalogue,Wholesale,Bank Transfer,None,Food & Beverage,4,334.21,0.0,1336.84,773.8,563.04,42.1,63.95,39267,0.071,0.154,62.4,12,Satisfied,4,2023-05-31
+211,Mike,Walker,Non-binary,20,45-54,South,Online,Budget,Cash,Discount,Electronics,49,164.02,0.31,5545.52,3302.25,2243.27,40.5,3713.12,40028,0.209,0.142,2.7,10,Satisfied,4,2022-02-09
+212,Zach,Lee,Non-binary,51,65+,East,In-Store,Budget,Debit Card,Discount,Toys,35,456.94,0.1,14393.61,10477.79,3915.82,27.2,4642.7,17454,0.092,0.06,5.8,1,Very Satisfied,5,2022-11-08
+213,Carlos,Martinez,Male,52,35-44,South,Mobile App,Standard,Cash,Discount,Automotive,16,424.03,0.23,5224.05,2502.77,2721.28,52.1,388.25,33474,0.173,0.112,15.0,12,Very Satisfied,5,2022-12-29
+214,Hannah,Jackson,Female,33,35-44,North,Online,Standard,Bank Transfer,Discount,Clothing,19,330.11,0.04,6021.21,2742.26,3278.95,54.5,4029.33,23960,0.271,0.021,99.9,6,Satisfied,4,2023-01-23
+215,Xavier,Taylor,Female,63,45-54,North,In-Store,Budget,Credit Card,Flash Sale,Sports,32,331.44,0.35,6893.95,3813.27,3080.68,44.7,1434.06,36132,0.247,0.153,92.5,11,Neutral,3,2023-06-19
+216,George,White,Non-binary,38,35-44,West,Mobile App,Standard,Debit Card,Loyalty Points,Sports,41,395.77,0.25,12169.93,5606.67,6563.26,53.9,77.82,26340,0.142,0.17,83.6,2,Very Satisfied,5,2023-12-26
+217,Ethan,Smith,Male,41,18-24,West,Catalogue,Budget,Debit Card,Loyalty Points,Electronics,49,38.95,0.39,1164.22,691.57,472.65,40.6,1156.78,22292,0.317,0.042,83.1,1,Dissatisfied,2,2023-12-19
+218,Julia,Martin,Non-binary,64,18-24,East,Catalogue,Wholesale,Cash,Loyalty Points,Automotive,30,363.88,0.18,8951.45,6669.94,2281.51,25.5,1922.81,13919,0.316,0.053,17.6,2,Very Satisfied,5,2023-06-08
+219,Beth,Robinson,Non-binary,21,35-44,East,In-Store,Premium,Bank Transfer,None,Sports,45,353.49,0.0,15907.05,11842.25,4064.8,25.6,3503.55,14035,0.206,0.022,35.3,14,Very Dissatisfied,1,2023-12-29
+220,Nina,Robinson,Male,70,65+,Central,Mobile App,Premium,Cash,Flash Sale,Health,49,212.4,0.2,8326.08,4159.57,4166.51,50.0,843.36,25085,0.262,0.024,23.2,8,Dissatisfied,2,2023-11-05
+221,Laura,Thomas,Female,24,25-34,West,Online,Premium,Credit Card,Discount,Food & Beverage,33,270.71,0.33,5985.4,3657.25,2328.15,38.9,664.51,46957,0.235,0.036,97.2,7,Dissatisfied,2,2023-07-08
+222,Yara,Taylor,Female,22,18-24,East,In-Store,Budget,PayPal,BOGO,Clothing,8,376.51,0.08,2771.11,1442.98,1328.13,47.9,667.1,25686,0.069,0.093,36.5,7,Neutral,3,2022-09-22
+223,Tina,Thompson,Non-binary,31,35-44,South,In-Store,Wholesale,Credit Card,BOGO,Food & Beverage,30,325.14,0.15,8291.07,4270.89,4020.18,48.5,3678.09,110,0.294,0.057,70.6,5,Satisfied,4,2023-11-09
+224,Victor,Jackson,Non-binary,27,45-54,East,Online,Premium,Cash,Discount,Clothing,50,441.42,0.14,18981.06,10381.75,8599.31,45.3,2662.37,13502,0.325,0.18,27.0,3,Very Dissatisfied,1,2022-12-29
+225,Aaron,Davis,Male,28,65+,Central,Mobile App,Budget,Cash,BOGO,Toys,8,261.93,0.19,1697.31,1093.97,603.34,35.5,558.4,16784,0.077,0.171,63.6,1,Very Satisfied,5,2022-06-17
+226,George,White,Non-binary,39,45-54,Central,Catalogue,Wholesale,Bank Transfer,None,Toys,33,132.57,0.0,4374.81,2843.86,1530.95,35.0,3267.01,3329,0.07,0.021,3.8,12,Neutral,3,2022-10-14
+227,Beth,Johnson,Female,18,65+,Central,In-Store,Wholesale,Debit Card,Loyalty Points,Health,22,142.77,0.1,2826.85,2049.52,777.33,27.5,3205.64,38465,0.026,0.074,27.3,14,Satisfied,4,2022-04-08
+228,Quinn,Thompson,Female,52,35-44,East,Online,Premium,Bank Transfer,Discount,Home & Garden,49,205.79,0.15,8571.15,6265.96,2305.19,26.9,71.14,3759,0.032,0.016,13.1,5,Neutral,3,2022-11-16
+229,Hannah,Thompson,Male,56,25-34,North,Catalogue,Budget,PayPal,Flash Sale,Books,38,302.99,0.07,10707.67,5813.64,4894.03,45.7,4654.55,2344,0.291,0.075,59.0,5,Very Satisfied,5,2022-10-04
+230,Alice,Thompson,Female,26,18-24,Central,In-Store,Budget,PayPal,Flash Sale,Sports,11,309.69,0.17,2827.47,1884.13,943.34,33.4,2638.09,26663,0.295,0.146,13.0,9,Dissatisfied,2,2022-07-22
+231,Oscar,Taylor,Non-binary,62,35-44,East,In-Store,Wholesale,Credit Card,BOGO,Beauty,17,145.1,0.12,2170.7,997.61,1173.09,54.0,4500.57,40251,0.272,0.026,79.0,11,Very Satisfied,5,2023-03-17
+232,Sam,Davis,Female,29,25-34,West,Mobile App,Premium,Cash,Flash Sale,Electronics,27,20.48,0.11,492.13,363.95,128.18,26.0,1693.4,28515,0.235,0.067,33.3,5,Very Satisfied,5,2022-10-27
+233,George,Clark,Male,48,25-34,West,Catalogue,Premium,Credit Card,Flash Sale,Food & Beverage,35,400.94,0.19,11366.65,8517.05,2849.6,25.1,1466.75,12451,0.317,0.051,52.4,10,Neutral,3,2022-04-17
+234,Kevin,Thompson,Non-binary,54,55-64,West,In-Store,Budget,Bank Transfer,Flash Sale,Toys,17,383.24,0.37,4104.5,1964.15,2140.35,52.1,2238.21,13195,0.207,0.166,23.0,14,Very Satisfied,5,2023-01-31
+235,Xavier,Robinson,Male,18,25-34,East,Catalogue,Standard,Credit Card,None,Books,31,239.15,0.0,7413.65,4057.78,3355.87,45.3,1976.28,28433,0.25,0.002,43.1,13,Satisfied,4,2023-09-03
+236,Cole,Taylor,Female,40,25-34,West,In-Store,Budget,Cash,BOGO,Health,14,290.27,0.19,3291.66,1713.5,1578.16,47.9,1729.3,10477,0.155,0.062,93.2,3,Dissatisfied,2,2022-08-17
+237,Diana,Johnson,Female,29,45-54,West,Mobile App,Budget,PayPal,Flash Sale,Automotive,2,80.8,0.2,129.28,70.27,59.01,45.6,3828.08,11666,0.09,0.106,8.0,8,Very Dissatisfied,1,2022-08-23
+238,Beth,Brown,Non-binary,41,45-54,East,In-Store,Budget,Credit Card,Loyalty Points,Electronics,28,350.23,0.09,8923.86,4082.96,4840.9,54.2,4336.02,12513,0.187,0.185,52.4,11,Very Dissatisfied,1,2022-07-01
+239,Dana,Davis,Female,48,45-54,Central,Online,Standard,PayPal,BOGO,Sports,8,128.45,0.23,791.25,489.84,301.41,38.1,893.56,45384,0.172,0.175,72.3,5,Satisfied,4,2022-10-29
+240,Sam,Lee,Male,26,18-24,South,In-Store,Standard,PayPal,Loyalty Points,Food & Beverage,43,285.97,0.11,10944.07,5254.23,5689.84,52.0,4360.15,36216,0.347,0.093,13.9,4,Dissatisfied,2,2023-06-07
+241,Julia,White,Male,25,45-54,North,Online,Budget,Bank Transfer,BOGO,Electronics,25,191.14,0.17,3966.15,1942.46,2023.69,51.0,156.29,12855,0.18,0.098,48.0,2,Dissatisfied,2,2023-12-18
+242,Nina,Thomas,Male,49,18-24,South,Mobile App,Budget,PayPal,None,Home & Garden,19,43.0,0.0,817.0,381.06,435.94,53.4,524.28,7973,0.272,0.058,82.0,1,Satisfied,4,2023-11-28
+243,Alice,Martin,Male,28,45-54,Central,In-Store,Standard,Bank Transfer,BOGO,Clothing,25,377.77,0.28,6799.86,5085.16,1714.7,25.2,1734.44,282,0.088,0.122,9.8,9,Very Satisfied,5,2023-10-28
+244,Mike,Thomas,Female,49,18-24,West,Catalogue,Standard,Debit Card,None,Automotive,49,339.8,0.0,16650.2,12448.07,4202.13,25.2,3055.72,43839,0.298,0.06,91.8,1,Neutral,3,2022-08-23
+245,Kevin,Thomas,Male,58,65+,East,Online,Wholesale,PayPal,Flash Sale,Sports,27,131.18,0.4,2125.12,1091.03,1034.09,48.7,557.53,35031,0.35,0.115,98.4,6,Satisfied,4,2022-02-27
+246,Fiona,Anderson,Male,27,25-34,North,In-Store,Wholesale,Bank Transfer,None,Toys,42,372.11,0.0,15628.62,7968.13,7660.49,49.0,4876.67,37025,0.325,0.032,69.4,8,Very Satisfied,5,2022-03-30
+247,Sam,Jackson,Female,36,25-34,West,Catalogue,Premium,Debit Card,Flash Sale,Automotive,16,469.75,0.22,5862.48,4272.09,1590.39,27.1,2123.03,29605,0.271,0.006,85.3,10,Neutral,3,2022-01-02
+248,Sam,Johnson,Male,44,18-24,West,Mobile App,Budget,PayPal,Flash Sale,Sports,47,301.23,0.2,11326.25,7113.54,4212.71,37.2,4182.86,48271,0.147,0.111,46.2,5,Neutral,3,2022-03-10
+249,Nina,Wilson,Female,47,25-34,West,Mobile App,Standard,Credit Card,Discount,Electronics,5,478.86,0.11,2130.93,1561.61,569.32,26.7,4967.97,17354,0.262,0.091,12.8,3,Neutral,3,2023-10-29
+250,Aaron,Walker,Male,30,35-44,South,In-Store,Wholesale,Bank Transfer,Discount,Books,33,364.88,0.06,11318.58,6610.48,4708.1,41.6,1912.56,9236,0.137,0.18,47.5,11,Very Dissatisfied,1,2023-02-22
+251,Nina,Garcia,Non-binary,58,25-34,East,In-Store,Budget,Debit Card,Discount,Sports,13,350.38,0.11,4053.9,1995.52,2058.38,50.8,1419.36,45485,0.073,0.168,57.4,3,Very Satisfied,5,2023-07-02
+252,Mike,Davis,Non-binary,22,65+,East,Online,Budget,Bank Transfer,None,Food & Beverage,32,131.88,0.0,4220.16,2670.1,1550.06,36.7,1119.05,49156,0.039,0.193,96.7,5,Satisfied,4,2022-07-25
+253,Quinn,Lewis,Male,44,25-34,East,Mobile App,Wholesale,Debit Card,None,Beauty,36,443.85,0.0,15978.6,11569.49,4409.11,27.6,3411.42,5204,0.199,0.016,26.9,3,Satisfied,4,2022-02-09
+254,Julia,Brown,Male,66,18-24,East,In-Store,Standard,Bank Transfer,None,Automotive,40,424.26,0.0,16970.4,7705.31,9265.09,54.6,3004.91,27443,0.148,0.053,64.7,13,Dissatisfied,2,2023-04-30
+255,Laura,Walker,Female,27,45-54,Central,Online,Wholesale,Bank Transfer,Loyalty Points,Clothing,39,419.38,0.22,12757.54,8918.78,3838.76,30.1,4159.34,31580,0.285,0.106,90.0,5,Very Satisfied,5,2023-08-13
+256,Kevin,White,Female,35,35-44,North,In-Store,Standard,Debit Card,Flash Sale,Health,19,378.63,0.38,4460.26,2268.67,2191.59,49.1,2899.52,44393,0.182,0.091,10.4,13,Very Dissatisfied,1,2023-03-18
+257,Bob,Martin,Female,33,55-64,North,Online,Standard,Cash,None,Clothing,18,401.67,0.0,7230.06,4319.38,2910.68,40.3,3061.84,21320,0.259,0.015,86.3,3,Very Dissatisfied,1,2023-06-14
+258,Laura,Robinson,Non-binary,47,65+,East,Mobile App,Premium,Bank Transfer,Discount,Beauty,35,424.88,0.3,10409.56,5987.98,4421.58,42.5,809.5,32883,0.034,0.008,29.9,10,Dissatisfied,2,2023-01-13
+259,Nina,Lewis,Non-binary,25,35-44,South,Catalogue,Premium,PayPal,Loyalty Points,Food & Beverage,2,27.93,0.25,41.89,25.85,16.04,38.3,1958.91,35493,0.099,0.008,76.9,8,Very Dissatisfied,1,2023-09-26
+260,Victor,Martinez,Male,42,18-24,North,Online,Budget,Cash,Loyalty Points,Automotive,40,83.36,0.19,2700.86,1393.31,1307.55,48.4,1504.2,17614,0.107,0.08,8.8,3,Neutral,3,2023-11-08
+261,Alice,Garcia,Non-binary,56,45-54,Central,In-Store,Premium,Bank Transfer,Loyalty Points,Electronics,37,440.08,0.36,10421.09,5178.87,5242.22,50.3,780.91,28757,0.183,0.055,80.1,10,Very Satisfied,5,2023-08-14
+262,Quinn,Taylor,Male,32,25-34,North,Online,Budget,Bank Transfer,Loyalty Points,Electronics,41,371.73,0.3,10668.65,6212.53,4456.12,41.8,3685.83,42098,0.261,0.15,24.3,12,Dissatisfied,2,2023-07-20
+263,Nina,Harris,Female,70,18-24,North,Online,Premium,PayPal,Loyalty Points,Health,8,81.51,0.04,626.0,392.97,233.03,37.2,1585.61,18590,0.277,0.045,61.6,8,Neutral,3,2023-11-16
+264,Yara,Thompson,Non-binary,61,65+,Central,Mobile App,Wholesale,Debit Card,Discount,Home & Garden,12,112.02,0.07,1250.14,650.47,599.67,48.0,1137.28,7686,0.069,0.114,25.9,9,Neutral,3,2023-10-24
+265,Oscar,Brown,Non-binary,38,25-34,East,Online,Wholesale,Bank Transfer,None,Home & Garden,47,148.77,0.0,6992.19,5203.84,1788.35,25.6,4574.36,29067,0.013,0.055,78.9,10,Very Dissatisfied,1,2023-03-21
+266,Ivan,White,Non-binary,24,25-34,North,Mobile App,Premium,PayPal,Flash Sale,Electronics,26,213.77,0.37,3501.55,2225.04,1276.51,36.5,3288.39,27383,0.28,0.16,86.1,11,Neutral,3,2023-06-30
+267,Ivan,Walker,Non-binary,63,35-44,South,In-Store,Premium,Debit Card,None,Sports,3,101.33,0.0,303.99,211.57,92.42,30.4,3800.04,28722,0.303,0.126,33.7,9,Neutral,3,2023-10-25
+268,Cole,Martinez,Non-binary,28,45-54,East,Mobile App,Wholesale,PayPal,Loyalty Points,Beauty,3,406.83,0.01,1208.29,648.33,559.96,46.3,1977.4,25703,0.016,0.139,20.7,3,Very Dissatisfied,1,2023-02-15
+269,Cole,Lewis,Non-binary,57,55-64,Central,Catalogue,Premium,Bank Transfer,Flash Sale,Automotive,49,35.45,0.21,1372.27,997.32,374.95,27.3,4149.27,8693,0.059,0.001,89.1,4,Dissatisfied,2,2022-09-30
+270,Sam,Clark,Male,41,35-44,West,Mobile App,Premium,Bank Transfer,Discount,Electronics,31,424.91,0.16,11064.66,6897.79,4166.87,37.7,2923.66,41157,0.211,0.184,26.1,8,Dissatisfied,2,2023-11-17
+271,Aaron,Robinson,Non-binary,21,35-44,West,In-Store,Budget,Credit Card,None,Beauty,24,51.23,0.0,1229.52,571.9,657.62,53.5,103.27,644,0.042,0.166,34.3,10,Very Satisfied,5,2022-07-05
+272,Beth,Brown,Male,38,45-54,Central,In-Store,Budget,Debit Card,BOGO,Electronics,29,453.15,0.4,7884.81,5460.18,2424.63,30.8,965.31,22118,0.066,0.086,47.6,1,Satisfied,4,2022-11-14
+273,Fiona,Jackson,Female,28,18-24,West,Online,Wholesale,Debit Card,Flash Sale,Automotive,24,62.66,0.03,1458.72,949.94,508.78,34.9,842.23,23694,0.106,0.076,24.7,9,Very Dissatisfied,1,2022-12-11
+274,Yara,Clark,Non-binary,35,35-44,West,Catalogue,Premium,Debit Card,BOGO,Toys,37,327.32,0.14,10415.32,5508.16,4907.16,47.1,4873.48,20838,0.178,0.196,67.0,7,Neutral,3,2022-05-13
+275,Victor,Harris,Female,39,65+,Central,Online,Budget,Credit Card,Discount,Clothing,22,157.28,0.34,2283.71,1381.11,902.6,39.5,961.18,7149,0.32,0.105,81.3,8,Very Dissatisfied,1,2022-03-01
+276,Diana,Davis,Female,48,25-34,South,Catalogue,Budget,Cash,Loyalty Points,Health,1,458.11,0.23,352.74,195.2,157.54,44.7,3619.19,35653,0.251,0.178,41.2,4,Satisfied,4,2023-10-05
+277,Nina,Martinez,Female,35,45-54,West,Catalogue,Standard,Cash,Loyalty Points,Health,3,374.76,0.13,978.12,660.99,317.13,32.4,2377.41,19898,0.241,0.038,76.8,12,Satisfied,4,2022-10-10
+278,Hannah,Harris,Non-binary,53,25-34,North,Online,Premium,PayPal,None,Electronics,26,129.46,0.0,3365.96,1608.92,1757.04,52.2,1201.72,8718,0.086,0.09,45.3,11,Very Satisfied,5,2023-02-01
+279,Paula,Lee,Male,44,35-44,Central,Mobile App,Premium,Bank Transfer,BOGO,Health,30,311.89,0.38,5801.15,3659.18,2141.97,36.9,2000.82,5095,0.012,0.014,65.3,12,Satisfied,4,2023-08-09
+280,Victor,Walker,Female,54,18-24,North,Catalogue,Standard,Bank Transfer,Flash Sale,Electronics,32,69.24,0.01,2193.52,1188.35,1005.17,45.8,1184.51,1306,0.111,0.167,72.0,7,Very Dissatisfied,1,2023-05-11
+281,George,Anderson,Male,33,65+,Central,Catalogue,Standard,Credit Card,Loyalty Points,Books,49,458.32,0.08,20661.07,15249.34,5411.73,26.2,1406.26,21790,0.165,0.114,71.8,2,Dissatisfied,2,2023-05-16
+282,Ivan,Jackson,Male,21,45-54,North,In-Store,Budget,Bank Transfer,Loyalty Points,Toys,30,128.25,0.14,3308.85,1738.62,1570.23,47.5,225.3,49083,0.322,0.102,32.4,9,Neutral,3,2022-07-16
+283,Paula,Johnson,Female,24,18-24,West,Mobile App,Wholesale,Cash,Loyalty Points,Electronics,47,160.19,0.3,5270.25,3538.67,1731.58,32.9,1305.64,828,0.126,0.117,76.2,6,Neutral,3,2023-01-20
+284,Nina,Lewis,Male,56,45-54,East,In-Store,Budget,Bank Transfer,Loyalty Points,Health,37,495.79,0.27,13391.29,6357.39,7033.9,52.5,859.23,8463,0.19,0.195,31.0,1,Very Dissatisfied,1,2022-10-10
+285,Quinn,Thomas,Female,25,65+,South,Online,Standard,Bank Transfer,BOGO,Home & Garden,10,171.07,0.09,1556.74,827.81,728.93,46.8,4267.09,563,0.041,0.186,9.4,12,Dissatisfied,2,2022-12-15
+286,Beth,Taylor,Non-binary,38,45-54,South,Online,Standard,Bank Transfer,Discount,Electronics,26,182.25,0.18,3885.57,2265.73,1619.84,41.7,131.63,20608,0.105,0.188,87.2,11,Very Satisfied,5,2023-01-05
+287,Rachel,Thompson,Non-binary,19,45-54,Central,In-Store,Budget,Debit Card,Flash Sale,Sports,16,247.5,0.25,2970.0,2020.75,949.25,32.0,4320.7,2498,0.231,0.054,97.0,14,Very Satisfied,5,2023-10-04
+288,Oscar,Anderson,Non-binary,49,25-34,Central,Mobile App,Premium,PayPal,Discount,Food & Beverage,47,244.83,0.11,10241.24,6708.28,3532.96,34.5,434.34,35234,0.068,0.04,85.4,12,Neutral,3,2022-09-10
+289,Julia,Taylor,Female,56,55-64,East,Catalogue,Budget,Bank Transfer,Loyalty Points,Automotive,15,329.34,0.38,3062.86,2192.7,870.16,28.4,2492.69,48564,0.175,0.179,96.6,8,Dissatisfied,2,2022-01-15
+290,Wendy,Johnson,Male,32,65+,South,Mobile App,Premium,Debit Card,Loyalty Points,Sports,18,473.14,0.03,8261.02,3844.78,4416.24,53.5,3933.29,36849,0.216,0.199,12.0,4,Neutral,3,2022-10-24
+291,Julia,Thomas,Female,44,18-24,Central,Catalogue,Wholesale,Credit Card,Flash Sale,Automotive,11,407.6,0.22,3497.21,2290.06,1207.15,34.5,4754.98,39464,0.082,0.126,60.9,12,Very Dissatisfied,1,2023-04-21
+292,Ethan,Thomas,Non-binary,28,55-64,West,Online,Budget,PayPal,BOGO,Home & Garden,12,287.42,0.26,2552.29,1695.55,856.74,33.6,4835.61,48656,0.307,0.02,84.1,2,Very Satisfied,5,2022-08-17
+293,Carlos,Davis,Female,44,55-64,East,Online,Budget,PayPal,Loyalty Points,Beauty,2,80.72,0.22,125.92,57.37,68.55,54.4,1819.25,37331,0.227,0.091,55.8,4,Very Dissatisfied,1,2022-02-13
+294,Diana,Wilson,Female,22,18-24,East,Mobile App,Budget,Bank Transfer,Discount,Electronics,4,67.98,0.26,201.22,129.09,72.13,35.8,1912.08,22535,0.199,0.107,53.7,5,Dissatisfied,2,2022-04-21
+295,Diana,Thomas,Female,54,35-44,North,Online,Standard,Debit Card,Discount,Automotive,3,465.84,0.22,1090.07,728.69,361.38,33.2,513.76,10355,0.306,0.133,20.0,11,Dissatisfied,2,2023-03-08
+296,Tina,Brown,Non-binary,18,35-44,South,Online,Wholesale,Cash,Flash Sale,Books,12,166.13,0.01,1973.62,1181.44,792.18,40.1,3049.14,12248,0.238,0.082,42.6,6,Very Satisfied,5,2022-09-06
+297,Sam,Taylor,Non-binary,65,55-64,South,Online,Budget,Credit Card,Discount,Health,4,280.96,0.11,1000.22,475.3,524.92,52.5,847.26,19585,0.098,0.176,68.0,2,Neutral,3,2022-09-02
+298,Diana,Martin,Non-binary,57,55-64,North,Catalogue,Standard,Debit Card,BOGO,Electronics,14,138.12,0.15,1643.63,980.22,663.41,40.4,3044.36,23049,0.262,0.028,51.4,10,Neutral,3,2022-12-15
+299,Hannah,Thomas,Male,26,45-54,North,Catalogue,Premium,PayPal,Loyalty Points,Automotive,28,236.42,0.08,6090.18,3741.57,2348.61,38.6,1724.69,8733,0.288,0.125,65.1,1,Neutral,3,2023-05-04
+300,Oscar,Martin,Female,51,35-44,Central,In-Store,Wholesale,PayPal,Flash Sale,Sports,33,166.64,0.35,3574.43,1902.84,1671.59,46.8,4333.48,38125,0.139,0.159,47.5,13,Neutral,3,2023-09-25
+301,Oscar,Taylor,Female,53,55-64,Central,Catalogue,Budget,Credit Card,Loyalty Points,Clothing,2,342.91,0.1,617.24,413.28,203.96,33.0,1791.93,35473,0.234,0.139,5.1,14,Very Dissatisfied,1,2022-01-26
+302,Tina,Martin,Male,67,35-44,West,Online,Budget,Debit Card,None,Beauty,6,21.71,0.0,130.26,96.37,33.89,26.0,2677.34,40363,0.304,0.163,12.8,10,Satisfied,4,2022-12-15
+303,Xavier,Robinson,Non-binary,51,65+,South,In-Store,Wholesale,PayPal,BOGO,Food & Beverage,12,72.61,0.22,679.63,360.39,319.24,47.0,1150.02,40538,0.259,0.062,89.1,6,Neutral,3,2022-01-17
+304,Xavier,Davis,Non-binary,47,65+,East,Online,Standard,PayPal,Discount,Sports,5,317.53,0.3,1111.35,565.83,545.52,49.1,3414.35,37349,0.082,0.057,3.0,3,Very Satisfied,5,2022-02-17
+305,Yara,Thomas,Male,58,25-34,West,Online,Wholesale,Cash,Discount,Clothing,15,21.51,0.33,216.18,138.83,77.35,35.8,4064.62,33560,0.227,0.197,41.2,10,Satisfied,4,2023-01-27
+306,Julia,Harris,Non-binary,32,25-34,North,Mobile App,Premium,PayPal,BOGO,Home & Garden,37,330.15,0.19,9894.6,6464.36,3430.24,34.7,2130.9,34471,0.235,0.143,71.9,1,Very Satisfied,5,2022-09-24
+307,Carlos,Lewis,Male,50,55-64,Central,In-Store,Premium,Bank Transfer,BOGO,Home & Garden,45,28.67,0.35,838.6,408.92,429.68,51.2,2273.56,43782,0.334,0.148,46.9,8,Satisfied,4,2022-06-02
+308,Aaron,Davis,Non-binary,23,18-24,North,In-Store,Premium,Debit Card,BOGO,Food & Beverage,25,317.84,0.03,7707.62,5673.77,2033.85,26.4,4784.64,46909,0.024,0.065,20.3,3,Satisfied,4,2023-06-22
+309,Ivan,Lee,Female,35,35-44,East,Mobile App,Standard,Debit Card,BOGO,Toys,29,154.29,0.29,3176.83,1577.85,1598.98,50.3,4008.62,28736,0.344,0.021,68.4,3,Very Satisfied,5,2022-03-07
+310,Ivan,Smith,Male,53,18-24,North,Mobile App,Budget,Credit Card,BOGO,Books,34,179.31,0.35,3962.75,2501.38,1461.37,36.9,4509.81,25502,0.341,0.188,97.9,12,Dissatisfied,2,2023-09-20
+311,Quinn,Jackson,Non-binary,42,18-24,North,Catalogue,Wholesale,Bank Transfer,Loyalty Points,Toys,33,329.73,0.32,7399.14,5211.12,2188.02,29.6,3918.93,500,0.234,0.152,93.5,3,Very Satisfied,5,2022-07-26
+312,Yara,Martinez,Non-binary,33,35-44,Central,Online,Wholesale,Credit Card,Flash Sale,Toys,48,455.95,0.35,14225.64,9609.07,4616.57,32.5,4403.8,36638,0.09,0.043,98.7,9,Very Dissatisfied,1,2023-10-22
+313,Bob,Johnson,Female,21,65+,West,Online,Premium,Debit Card,Loyalty Points,Beauty,7,460.26,0.3,2255.27,1462.38,792.89,35.2,74.49,19170,0.284,0.129,83.8,8,Dissatisfied,2,2022-02-18
+314,George,Anderson,Female,31,45-54,Central,Online,Budget,Cash,Flash Sale,Beauty,16,332.57,0.29,3778.0,2624.85,1153.15,30.5,268.89,36061,0.282,0.013,94.5,8,Dissatisfied,2,2023-12-05
+315,Sam,Taylor,Female,44,18-24,South,Mobile App,Standard,Bank Transfer,Flash Sale,Home & Garden,35,45.33,0.13,1380.3,730.11,650.19,47.1,1911.1,11120,0.238,0.145,7.6,5,Very Dissatisfied,1,2023-01-14
+316,Paula,Jackson,Female,68,25-34,South,Catalogue,Premium,PayPal,Discount,Automotive,14,54.25,0.36,486.08,275.58,210.5,43.3,3454.95,22692,0.116,0.112,9.0,5,Very Dissatisfied,1,2022-08-28
+317,Quinn,Walker,Male,66,55-64,Central,Catalogue,Premium,Credit Card,Flash Sale,Sports,6,403.09,0.22,1886.46,1154.89,731.57,38.8,3052.03,31897,0.199,0.196,76.5,3,Very Satisfied,5,2023-02-06
+318,Hannah,Thompson,Female,40,65+,South,In-Store,Premium,PayPal,BOGO,Toys,13,418.62,0.37,3428.5,2039.86,1388.64,40.5,2521.0,25995,0.287,0.139,40.5,4,Dissatisfied,2,2022-11-19
+319,Mike,Brown,Non-binary,34,55-64,South,Mobile App,Premium,Debit Card,Loyalty Points,Beauty,43,255.08,0.24,8336.01,5331.16,3004.85,36.0,549.17,28686,0.261,0.155,49.9,13,Very Satisfied,5,2022-02-24
+320,Uma,Lewis,Male,69,65+,North,Catalogue,Budget,Bank Transfer,Loyalty Points,Clothing,10,277.02,0.36,1772.93,1224.05,548.88,31.0,3259.98,46030,0.07,0.036,47.5,6,Very Satisfied,5,2023-01-31
+321,Julia,Lee,Female,33,55-64,Central,Mobile App,Standard,PayPal,Flash Sale,Electronics,45,101.03,0.28,3273.37,2096.67,1176.7,35.9,2728.27,14520,0.045,0.178,32.7,12,Neutral,3,2023-07-30
+322,Alice,Anderson,Non-binary,21,65+,Central,Online,Standard,PayPal,Loyalty Points,Food & Beverage,24,207.14,0.22,3877.66,1816.93,2060.73,53.1,2777.55,1769,0.225,0.033,92.2,10,Neutral,3,2023-04-11
+323,Rachel,Thompson,Male,42,35-44,North,Catalogue,Budget,Credit Card,Flash Sale,Clothing,48,196.79,0.12,8312.41,4583.94,3728.47,44.9,3585.91,39929,0.07,0.163,63.9,12,Dissatisfied,2,2023-03-10
+324,Quinn,Garcia,Male,26,35-44,Central,Online,Standard,Credit Card,Flash Sale,Toys,20,298.9,0.09,5439.98,3251.23,2188.75,40.2,693.16,38104,0.333,0.117,27.6,4,Dissatisfied,2,2022-05-25
+325,Bob,Martinez,Male,41,45-54,West,Mobile App,Budget,Credit Card,BOGO,Home & Garden,42,180.77,0.36,4859.1,3468.01,1391.09,28.6,881.03,36347,0.196,0.163,78.1,3,Satisfied,4,2023-05-24
+326,Rachel,Wilson,Male,22,55-64,South,In-Store,Premium,Bank Transfer,Flash Sale,Books,34,140.65,0.28,3443.11,1693.63,1749.48,50.8,2134.08,10077,0.231,0.067,6.5,4,Dissatisfied,2,2022-07-08
+327,Oscar,Wilson,Female,43,65+,East,Online,Standard,Debit Card,None,Books,32,65.94,0.0,2110.08,1283.69,826.39,39.2,3487.99,11240,0.066,0.119,21.4,13,Satisfied,4,2023-07-28
+328,Fiona,Taylor,Non-binary,21,55-64,West,Online,Budget,PayPal,None,Toys,33,233.33,0.0,7699.89,5179.16,2520.73,32.7,1827.01,39458,0.139,0.087,1.0,14,Very Dissatisfied,1,2023-05-15
+329,Hannah,Anderson,Male,62,55-64,West,Catalogue,Premium,Bank Transfer,Loyalty Points,Beauty,5,405.43,0.12,1783.89,896.72,887.17,49.7,1283.96,17063,0.153,0.113,60.1,5,Neutral,3,2023-08-23
+330,Alice,Harris,Male,23,55-64,South,In-Store,Budget,Cash,Loyalty Points,Automotive,48,277.57,0.32,9059.88,4474.95,4584.93,50.6,853.59,19956,0.161,0.095,49.5,7,Very Dissatisfied,1,2023-02-15
+331,Quinn,Johnson,Male,23,45-54,North,Catalogue,Wholesale,Bank Transfer,Flash Sale,Clothing,24,410.86,0.34,6508.02,4194.3,2313.72,35.6,725.78,47233,0.312,0.038,73.8,7,Very Dissatisfied,1,2023-02-17
+332,Dana,Harris,Male,39,25-34,East,In-Store,Wholesale,PayPal,Flash Sale,Clothing,47,487.92,0.21,18116.47,9866.49,8249.98,45.5,2184.4,40270,0.308,0.168,50.7,14,Very Satisfied,5,2022-08-05
+333,Uma,Wilson,Non-binary,25,45-54,North,Mobile App,Wholesale,Cash,None,Beauty,43,226.62,0.0,9744.66,6992.02,2752.64,28.2,1603.48,38467,0.245,0.195,6.0,14,Very Satisfied,5,2023-12-12
+334,Dana,Taylor,Male,22,25-34,Central,Mobile App,Budget,Cash,None,Clothing,13,109.24,0.0,1420.12,751.8,668.32,47.1,3734.02,185,0.295,0.09,3.6,8,Dissatisfied,2,2022-10-18
+335,Uma,Harris,Female,29,35-44,East,Catalogue,Wholesale,Cash,Discount,Automotive,4,455.25,0.39,1110.81,667.73,443.08,39.9,3808.91,42466,0.223,0.122,92.9,14,Very Dissatisfied,1,2023-02-12
+336,Hannah,Brown,Male,54,18-24,South,Catalogue,Budget,Cash,BOGO,Toys,16,499.05,0.38,4950.58,3021.87,1928.71,39.0,183.24,3806,0.243,0.185,84.4,7,Dissatisfied,2,2022-08-16
+337,Oscar,Thomas,Female,31,55-64,Central,Catalogue,Budget,Debit Card,None,Beauty,29,47.83,0.0,1387.07,1002.33,384.74,27.7,2407.25,44983,0.316,0.169,75.1,3,Very Dissatisfied,1,2023-05-23
+338,Mike,Anderson,Female,68,25-34,East,In-Store,Wholesale,Credit Card,Flash Sale,Beauty,18,493.09,0.27,6479.2,3141.84,3337.36,51.5,3663.58,48911,0.097,0.059,78.9,7,Neutral,3,2022-05-01
+339,Dana,Davis,Non-binary,69,35-44,Central,Mobile App,Premium,Bank Transfer,BOGO,Beauty,39,33.58,0.18,1073.89,531.35,542.54,50.5,3094.61,17079,0.211,0.052,14.0,12,Very Satisfied,5,2022-11-01
+340,George,Robinson,Non-binary,27,25-34,South,Catalogue,Budget,Bank Transfer,Loyalty Points,Automotive,12,304.88,0.04,3512.22,2587.52,924.7,26.3,223.87,3363,0.116,0.129,7.6,4,Very Satisfied,5,2023-05-22
+341,Julia,Martin,Female,67,25-34,South,Catalogue,Budget,Bank Transfer,None,Electronics,30,398.14,0.0,11944.2,5592.03,6352.17,53.2,2524.97,36168,0.321,0.114,23.3,14,Neutral,3,2022-07-26
+342,Ethan,White,Female,19,18-24,West,Mobile App,Wholesale,Cash,Loyalty Points,Beauty,11,220.61,0.15,2062.7,1247.06,815.64,39.5,2653.35,8113,0.263,0.195,68.1,7,Very Dissatisfied,1,2022-09-10
+343,Ethan,Smith,Male,51,55-64,North,Catalogue,Premium,Bank Transfer,BOGO,Food & Beverage,2,365.79,0.34,482.84,326.39,156.45,32.4,1944.5,42261,0.217,0.031,28.8,4,Very Satisfied,5,2023-11-27
+344,Yara,Thomas,Female,39,65+,North,Mobile App,Wholesale,Cash,Flash Sale,Automotive,9,381.75,0.15,2920.39,1858.76,1061.63,36.4,504.76,42635,0.123,0.026,7.8,11,Satisfied,4,2023-11-25
+345,Zach,Thomas,Male,21,65+,South,Catalogue,Standard,Bank Transfer,Discount,Electronics,50,131.73,0.06,6191.31,3258.32,2932.99,47.4,3646.7,9293,0.121,0.123,35.4,3,Neutral,3,2022-05-25
+346,Hannah,Brown,Non-binary,68,18-24,Central,In-Store,Premium,Cash,None,Clothing,18,81.22,0.0,1461.96,974.64,487.32,33.3,1973.17,10394,0.238,0.084,87.5,1,Dissatisfied,2,2022-04-06
+347,Cole,Brown,Female,42,18-24,Central,Catalogue,Wholesale,Cash,BOGO,Beauty,48,78.89,0.38,2347.77,1450.08,897.69,38.2,275.76,7195,0.117,0.016,97.8,10,Satisfied,4,2022-08-01
+348,Ivan,Davis,Female,38,55-64,North,Catalogue,Standard,PayPal,None,Clothing,45,285.18,0.0,12833.1,7512.82,5320.28,41.5,1842.02,1554,0.21,0.174,10.5,7,Neutral,3,2022-03-18
+349,Cole,Lewis,Non-binary,57,45-54,South,Online,Standard,PayPal,BOGO,Food & Beverage,15,170.5,0.35,1662.38,760.92,901.46,54.2,1735.15,9050,0.225,0.009,57.0,12,Dissatisfied,2,2022-01-27
+350,Nina,Robinson,Female,45,35-44,South,In-Store,Standard,PayPal,Discount,Clothing,13,382.2,0.07,4620.8,3344.79,1276.01,27.6,2928.59,13763,0.22,0.088,88.9,13,Satisfied,4,2023-07-27
+351,Beth,Brown,Female,60,45-54,South,In-Store,Wholesale,PayPal,BOGO,Beauty,15,121.86,0.26,1352.65,757.92,594.73,44.0,4741.34,30238,0.081,0.183,85.7,1,Very Satisfied,5,2022-12-25
+352,Rachel,Thomas,Male,22,55-64,Central,Online,Premium,PayPal,None,Toys,20,395.8,0.0,7916.0,4810.62,3105.38,39.2,1174.95,11021,0.31,0.054,55.4,5,Satisfied,4,2023-07-01
+353,Kevin,Martin,Male,67,65+,West,Online,Budget,Debit Card,None,Health,43,177.18,0.0,7618.74,4053.23,3565.51,46.8,4560.96,45114,0.295,0.047,22.9,12,Neutral,3,2023-09-27
+354,Bob,Smith,Non-binary,41,45-54,Central,Mobile App,Standard,Cash,Discount,Books,3,81.74,0.34,161.85,91.82,70.03,43.3,2510.87,2353,0.268,0.112,95.4,11,Very Dissatisfied,1,2023-08-18
+355,Julia,Martinez,Non-binary,68,65+,East,In-Store,Wholesale,Credit Card,None,Health,14,252.44,0.0,3534.16,2082.16,1452.0,41.1,3029.59,19070,0.054,0.033,44.6,5,Very Dissatisfied,1,2022-04-09
+356,Oscar,Robinson,Male,27,55-64,Central,Catalogue,Premium,Credit Card,BOGO,Health,34,254.9,0.05,8233.27,5227.26,3006.01,36.5,2821.76,26613,0.052,0.077,14.3,10,Satisfied,4,2023-03-14
+357,Wendy,Thomas,Male,44,55-64,South,Catalogue,Wholesale,Bank Transfer,Discount,Toys,33,18.72,0.04,593.05,425.92,167.13,28.2,1984.92,10084,0.118,0.065,67.7,5,Very Dissatisfied,1,2022-05-07
+358,Alice,Walker,Male,54,45-54,East,Mobile App,Wholesale,PayPal,Discount,Automotive,45,214.76,0.27,7054.87,4852.2,2202.67,31.2,4061.03,23113,0.164,0.047,61.0,7,Very Satisfied,5,2022-02-16
+359,Cole,Clark,Female,38,55-64,Central,Mobile App,Wholesale,Cash,Flash Sale,Electronics,50,285.12,0.01,14113.44,8939.15,5174.29,36.7,1827.84,6596,0.213,0.033,71.2,2,Very Satisfied,5,2023-12-07
+360,Cole,Garcia,Male,70,45-54,South,Online,Budget,Bank Transfer,BOGO,Food & Beverage,32,247.37,0.22,6174.36,3458.38,2715.98,44.0,4335.69,5301,0.318,0.183,65.5,13,Neutral,3,2023-03-30
+361,Yara,Clark,Female,46,45-54,East,Catalogue,Wholesale,Cash,Discount,Books,18,225.53,0.08,3734.78,2469.1,1265.68,33.9,4411.0,45077,0.039,0.089,99.5,2,Dissatisfied,2,2023-10-04
+362,Hannah,Martin,Female,64,55-64,North,Mobile App,Standard,PayPal,BOGO,Beauty,22,256.03,0.34,3717.56,2766.4,951.16,25.6,3545.08,46919,0.111,0.061,99.4,13,Satisfied,4,2023-02-02
+363,Ivan,Thomas,Male,24,45-54,North,In-Store,Budget,Debit Card,Loyalty Points,Home & Garden,35,230.38,0.0,8063.3,4352.6,3710.7,46.0,4896.94,12134,0.226,0.1,13.2,5,Very Dissatisfied,1,2022-03-01
+364,Fiona,Wilson,Male,36,65+,East,Mobile App,Premium,Debit Card,BOGO,Clothing,11,457.7,0.04,4833.31,3284.1,1549.21,32.1,4039.15,26025,0.194,0.014,29.9,7,Very Satisfied,5,2022-12-27
+365,Julia,Harris,Male,25,18-24,East,In-Store,Budget,Bank Transfer,BOGO,Sports,34,428.47,0.4,8740.79,4467.64,4273.15,48.9,3931.8,49478,0.21,0.185,64.6,11,Neutral,3,2022-10-11
+366,Rachel,Wilson,Female,30,18-24,North,Online,Standard,Bank Transfer,Loyalty Points,Home & Garden,19,286.76,0.17,4522.21,3270.16,1252.05,27.7,3461.97,35586,0.151,0.189,55.9,10,Dissatisfied,2,2023-11-06
+367,Victor,Robinson,Female,27,35-44,Central,Mobile App,Standard,Bank Transfer,BOGO,Toys,24,378.97,0.14,7821.94,4283.55,3538.39,45.2,2376.56,10818,0.147,0.058,46.4,3,Very Satisfied,5,2023-05-11
+368,Dana,Anderson,Female,41,25-34,South,Mobile App,Standard,PayPal,None,Toys,22,412.21,0.0,9068.62,5786.53,3282.09,36.2,2106.62,5915,0.111,0.197,91.7,7,Very Dissatisfied,1,2022-01-01
+369,Zach,Anderson,Female,69,18-24,South,In-Store,Wholesale,Credit Card,Discount,Food & Beverage,33,288.16,0.15,8082.89,4175.64,3907.25,48.3,750.29,44986,0.243,0.069,74.8,13,Satisfied,4,2023-03-12
+370,Oscar,Taylor,Female,40,18-24,South,Mobile App,Standard,PayPal,Loyalty Points,Food & Beverage,42,110.7,0.3,3254.58,1647.2,1607.38,49.4,2564.09,18412,0.106,0.022,94.1,7,Neutral,3,2022-03-25
+371,Diana,Robinson,Female,58,65+,East,Catalogue,Premium,Debit Card,Loyalty Points,Health,27,24.08,0.16,546.13,389.02,157.11,28.8,1389.65,49330,0.282,0.024,37.4,5,Satisfied,4,2022-01-06
+372,Tina,Johnson,Non-binary,27,18-24,Central,Catalogue,Budget,Cash,None,Home & Garden,23,387.03,0.0,8901.69,4209.45,4692.24,52.7,613.81,24233,0.032,0.153,72.7,1,Very Dissatisfied,1,2023-04-03
+373,Julia,Walker,Male,48,65+,East,In-Store,Premium,Cash,Loyalty Points,Electronics,35,487.97,0.3,11955.26,6549.02,5406.24,45.2,2780.35,30715,0.271,0.001,94.9,4,Very Satisfied,5,2023-12-27
+374,Wendy,Martinez,Male,31,65+,South,Mobile App,Budget,Cash,BOGO,Clothing,6,493.78,0.06,2784.92,1655.32,1129.6,40.6,2203.62,2723,0.181,0.164,98.9,14,Satisfied,4,2022-01-09
+375,Julia,Lee,Female,28,25-34,Central,In-Store,Standard,PayPal,Loyalty Points,Sports,14,308.07,0.36,2760.31,1769.4,990.91,35.9,520.08,46909,0.099,0.167,30.3,8,Satisfied,4,2023-12-24
+376,Paula,Harris,Female,58,18-24,North,Online,Premium,Debit Card,BOGO,Beauty,12,237.47,0.32,1937.76,979.18,958.58,49.5,98.06,15433,0.03,0.069,6.4,13,Dissatisfied,2,2022-12-18
+377,Aaron,Lee,Male,31,18-24,South,In-Store,Premium,Cash,Flash Sale,Clothing,41,66.68,0.25,2050.41,1270.15,780.26,38.1,4699.02,14055,0.063,0.121,97.3,8,Dissatisfied,2,2022-07-10
+378,Quinn,Wilson,Male,57,18-24,North,Catalogue,Budget,Debit Card,BOGO,Electronics,6,140.47,0.26,623.69,322.46,301.23,48.3,1439.54,46751,0.338,0.11,37.2,9,Very Dissatisfied,1,2023-04-07
+379,Alice,Taylor,Female,23,35-44,East,In-Store,Standard,Cash,None,Toys,40,412.28,0.0,16491.2,9024.82,7466.38,45.3,1001.1,34938,0.242,0.128,64.9,9,Neutral,3,2023-07-05
+380,Xavier,White,Non-binary,62,25-34,North,Online,Standard,Bank Transfer,BOGO,Books,50,142.34,0.01,7045.83,3928.35,3117.48,44.2,3564.64,47100,0.192,0.081,9.9,1,Dissatisfied,2,2022-09-14
+381,Quinn,Harris,Male,45,18-24,North,Online,Budget,Debit Card,Flash Sale,Automotive,43,418.62,0.3,12600.46,6647.17,5953.29,47.2,746.86,3528,0.134,0.135,11.4,12,Dissatisfied,2,2022-04-12
+382,Mike,Johnson,Male,58,55-64,Central,In-Store,Standard,Cash,Discount,Toys,47,5.01,0.37,148.35,99.44,48.91,33.0,825.35,49748,0.143,0.091,30.0,9,Very Dissatisfied,1,2023-09-17
+383,Nina,Taylor,Male,37,55-64,South,Online,Standard,Credit Card,BOGO,Sports,47,200.96,0.03,9161.77,5622.43,3539.34,38.6,3956.81,10107,0.161,0.195,59.2,14,Very Dissatisfied,1,2023-12-30
+384,Xavier,Robinson,Male,44,65+,Central,Catalogue,Premium,PayPal,BOGO,Toys,27,441.86,0.39,7277.43,5205.53,2071.9,28.5,4646.98,5454,0.109,0.057,61.4,3,Neutral,3,2023-11-10
+385,Ivan,Thompson,Non-binary,62,18-24,South,Online,Standard,PayPal,BOGO,Clothing,45,115.41,0.07,4829.91,2724.21,2105.7,43.6,3124.39,4532,0.181,0.017,31.6,14,Neutral,3,2023-08-07
+386,Xavier,Walker,Female,24,18-24,East,Mobile App,Budget,Credit Card,Discount,Books,20,55.67,0.09,1013.19,623.31,389.88,38.5,1968.53,47176,0.244,0.154,46.2,11,Very Dissatisfied,1,2022-05-26
+387,Victor,Smith,Female,47,55-64,Central,Catalogue,Wholesale,Debit Card,None,Food & Beverage,39,217.77,0.0,8493.03,4600.96,3892.07,45.8,1131.64,11482,0.136,0.109,93.8,4,Very Satisfied,5,2022-03-20
+388,Quinn,Martin,Male,20,55-64,North,Catalogue,Budget,Debit Card,None,Beauty,24,72.55,0.0,1741.2,871.24,869.96,50.0,4244.2,16666,0.166,0.015,91.2,6,Very Satisfied,5,2022-08-31
+389,Julia,Robinson,Female,41,45-54,East,Online,Standard,Credit Card,Loyalty Points,Toys,22,135.1,0.38,1842.76,1224.37,618.39,33.6,4780.28,23982,0.326,0.109,98.2,10,Neutral,3,2023-10-15
+390,Aaron,Garcia,Non-binary,38,35-44,South,Mobile App,Budget,Bank Transfer,Flash Sale,Automotive,24,336.08,0.14,6936.69,5202.24,1734.45,25.0,1572.22,28350,0.072,0.011,5.3,7,Neutral,3,2022-11-20
+391,Zach,Clark,Non-binary,64,18-24,West,Online,Premium,Debit Card,Loyalty Points,Health,10,66.44,0.26,491.66,273.75,217.91,44.3,3465.76,15646,0.275,0.141,24.6,11,Very Satisfied,5,2022-07-17
+392,Yara,Walker,Female,62,35-44,Central,Online,Premium,PayPal,Discount,Food & Beverage,2,261.22,0.02,511.99,305.43,206.56,40.3,3616.66,26821,0.116,0.178,63.5,6,Dissatisfied,2,2022-02-01
+393,Oscar,White,Female,65,45-54,West,Online,Premium,Bank Transfer,BOGO,Clothing,14,44.96,0.31,434.31,248.67,185.64,42.7,845.73,4251,0.32,0.132,14.3,14,Very Satisfied,5,2022-01-23
+394,Carlos,Clark,Female,27,35-44,West,Mobile App,Wholesale,Cash,Flash Sale,Health,23,426.38,0.14,8433.8,5521.11,2912.69,34.5,1926.75,19478,0.252,0.142,67.4,5,Very Dissatisfied,1,2022-11-15
+395,Bob,Wilson,Female,41,18-24,West,In-Store,Standard,Bank Transfer,Loyalty Points,Toys,50,66.82,0.37,2104.83,1203.5,901.33,42.8,2669.63,43815,0.236,0.051,2.2,14,Very Dissatisfied,1,2023-11-10
+396,Beth,Walker,Non-binary,28,65+,Central,Online,Premium,Credit Card,BOGO,Toys,50,53.05,0.13,2307.68,1189.76,1117.92,48.4,4738.18,6232,0.186,0.111,51.2,13,Satisfied,4,2023-01-06
+397,Wendy,Thompson,Non-binary,64,18-24,South,Online,Standard,Bank Transfer,Loyalty Points,Toys,4,466.07,0.36,1193.14,740.37,452.77,37.9,3571.89,15080,0.173,0.086,6.8,2,Very Dissatisfied,1,2022-03-16
+398,Paula,Robinson,Male,41,25-34,North,Online,Budget,Bank Transfer,None,Books,48,380.56,0.0,18266.88,11495.61,6771.27,37.1,949.59,3665,0.098,0.12,92.5,11,Very Satisfied,5,2022-06-13
+399,Julia,Walker,Female,31,18-24,West,Mobile App,Wholesale,Debit Card,Flash Sale,Books,10,380.52,0.4,2283.12,1117.33,1165.79,51.1,4016.62,22493,0.095,0.089,45.8,10,Very Satisfied,5,2023-08-23
+400,Wendy,Garcia,Non-binary,39,45-54,West,Catalogue,Budget,Cash,None,Books,34,468.06,0.0,15914.04,9080.39,6833.65,42.9,2593.8,28917,0.238,0.093,11.6,6,Very Dissatisfied,1,2023-04-14
+401,George,Martin,Non-binary,29,35-44,South,Online,Budget,Credit Card,None,Food & Beverage,32,339.49,0.0,10863.68,5117.73,5745.95,52.9,1779.23,6967,0.288,0.09,94.3,7,Neutral,3,2022-12-28
+402,Quinn,Johnson,Male,23,55-64,West,Online,Premium,Debit Card,None,Automotive,30,231.01,0.0,6930.3,5101.43,1828.87,26.4,1494.74,16098,0.079,0.018,99.4,4,Dissatisfied,2,2022-09-22
+403,Alice,Lee,Female,43,55-64,East,Catalogue,Budget,Bank Transfer,BOGO,Food & Beverage,17,44.96,0.37,481.52,271.18,210.34,43.7,4623.25,22663,0.173,0.079,21.6,10,Dissatisfied,2,2022-03-07
+404,Fiona,Lee,Male,64,25-34,Central,Mobile App,Premium,Credit Card,BOGO,Beauty,43,70.89,0.33,2042.34,1356.77,685.57,33.6,618.9,7175,0.012,0.172,4.3,3,Neutral,3,2023-02-05
+405,Wendy,Davis,Non-binary,65,35-44,South,In-Store,Budget,Bank Transfer,BOGO,Clothing,46,218.44,0.14,8641.49,4146.8,4494.69,52.0,2654.25,35273,0.163,0.159,82.3,7,Satisfied,4,2023-08-09
+406,Paula,Lewis,Non-binary,70,65+,East,Catalogue,Budget,Credit Card,Discount,Beauty,49,111.31,0.04,5236.02,3545.19,1690.83,32.3,1996.86,37572,0.141,0.125,9.8,14,Very Dissatisfied,1,2023-09-10
+407,Bob,Wilson,Non-binary,63,25-34,North,Mobile App,Premium,Bank Transfer,Discount,Clothing,25,373.04,0.1,8393.4,5233.23,3160.17,37.7,1984.25,5104,0.28,0.04,73.8,5,Satisfied,4,2023-08-03
+408,Quinn,Robinson,Female,26,25-34,South,In-Store,Standard,Bank Transfer,None,Health,4,102.25,0.0,409.0,224.28,184.72,45.2,4949.27,38950,0.33,0.037,69.2,6,Very Satisfied,5,2022-02-17
+409,Aaron,Martin,Female,70,35-44,East,Mobile App,Wholesale,PayPal,BOGO,Automotive,8,336.39,0.14,2314.36,1098.38,1215.98,52.5,529.13,18280,0.266,0.109,36.0,6,Satisfied,4,2022-08-25
+410,Xavier,Lee,Female,41,65+,Central,Catalogue,Standard,PayPal,Discount,Automotive,17,308.83,0.07,4882.6,3608.65,1273.95,26.1,3254.4,41583,0.145,0.03,13.0,4,Very Satisfied,5,2022-11-15
+411,Zach,Lewis,Non-binary,41,45-54,North,Mobile App,Wholesale,Debit Card,Flash Sale,Beauty,18,379.24,0.4,4095.79,2119.27,1976.52,48.3,1482.45,5286,0.171,0.042,48.8,8,Very Satisfied,5,2023-07-16
+412,Bob,Thomas,Non-binary,54,45-54,East,Catalogue,Budget,Debit Card,Loyalty Points,Sports,42,109.77,0.36,2950.62,1973.42,977.2,33.1,4201.96,9357,0.242,0.076,55.6,2,Satisfied,4,2023-01-23
+413,Ethan,Taylor,Female,69,65+,East,Mobile App,Wholesale,Cash,Flash Sale,Toys,13,274.77,0.07,3321.97,1716.34,1605.63,48.3,3266.67,12765,0.071,0.12,32.1,2,Satisfied,4,2022-04-16
+414,Kevin,Thompson,Female,61,35-44,Central,Online,Budget,PayPal,BOGO,Food & Beverage,42,465.67,0.01,19362.56,9956.49,9406.07,48.6,3749.08,40895,0.144,0.011,85.4,11,Very Dissatisfied,1,2022-10-13
+415,Alice,Thomas,Female,63,35-44,North,Online,Standard,PayPal,Discount,Clothing,48,98.58,0.07,4400.61,3288.12,1112.49,25.3,2552.82,43656,0.087,0.092,97.3,12,Dissatisfied,2,2022-03-26
+416,Julia,Anderson,Non-binary,52,55-64,West,In-Store,Premium,Debit Card,Flash Sale,Automotive,6,377.14,0.14,1946.04,1451.22,494.82,25.4,1397.47,44588,0.264,0.181,27.1,6,Very Satisfied,5,2023-12-10
+417,Kevin,Clark,Male,70,25-34,East,Online,Standard,PayPal,Flash Sale,Health,3,34.26,0.16,86.34,41.16,45.18,52.3,4938.92,13063,0.192,0.089,19.1,11,Neutral,3,2023-10-10
+418,Dana,Thompson,Non-binary,34,35-44,Central,In-Store,Premium,PayPal,BOGO,Toys,34,248.66,0.3,5918.11,3726.86,2191.25,37.0,3750.01,31756,0.167,0.052,83.6,7,Satisfied,4,2022-10-10
+419,Ethan,Jackson,Non-binary,52,65+,East,In-Store,Budget,Bank Transfer,Flash Sale,Health,10,355.21,0.12,3125.85,1485.54,1640.31,52.5,3176.65,3697,0.209,0.071,63.4,1,Very Dissatisfied,1,2022-08-31
+420,Mike,Harris,Female,54,35-44,South,Online,Standard,Credit Card,BOGO,Automotive,42,195.61,0.11,7311.9,4623.6,2688.3,36.8,2000.71,2323,0.052,0.14,62.8,13,Very Dissatisfied,1,2023-08-25
+421,Kevin,Walker,Male,52,65+,East,Catalogue,Premium,Debit Card,Discount,Clothing,24,424.17,0.04,9772.88,5789.82,3983.06,40.8,1640.44,10626,0.282,0.043,27.0,8,Neutral,3,2023-09-16
+422,Oscar,Anderson,Female,39,35-44,North,In-Store,Budget,PayPal,Flash Sale,Automotive,24,475.94,0.05,10851.43,5405.4,5446.03,50.2,4547.19,8747,0.172,0.144,31.8,13,Very Dissatisfied,1,2023-02-19
+423,Nina,Clark,Female,60,55-64,North,Mobile App,Premium,Debit Card,BOGO,Automotive,30,35.14,0.02,1033.12,636.33,396.79,38.4,3804.21,7117,0.256,0.092,11.2,11,Very Satisfied,5,2023-07-06
+424,Beth,Lewis,Male,41,65+,South,Mobile App,Premium,PayPal,Loyalty Points,Home & Garden,37,47.01,0.07,1617.61,904.05,713.56,44.1,2135.58,17503,0.051,0.199,59.5,8,Dissatisfied,2,2023-09-24
+425,Aaron,Martinez,Non-binary,65,45-54,West,Catalogue,Standard,Debit Card,BOGO,Clothing,7,42.73,0.18,245.27,117.29,127.98,52.2,1932.48,11219,0.178,0.117,58.0,1,Satisfied,4,2022-02-24
+426,Diana,Martinez,Female,52,55-64,West,Catalogue,Standard,Credit Card,Loyalty Points,Toys,23,334.16,0.05,7301.4,4319.79,2981.61,40.8,3602.91,3234,0.183,0.079,98.9,4,Dissatisfied,2,2023-10-20
+427,Nina,Davis,Non-binary,69,65+,South,Online,Premium,Bank Transfer,Flash Sale,Sports,5,274.51,0.22,1070.59,536.08,534.51,49.9,1226.97,22275,0.326,0.057,93.6,8,Very Satisfied,5,2022-10-29
+428,Xavier,Lee,Female,64,65+,Central,Mobile App,Premium,PayPal,BOGO,Health,9,475.76,0.31,2954.47,1721.8,1232.67,41.7,1777.19,3443,0.157,0.026,24.0,2,Neutral,3,2022-10-03
+429,Diana,Smith,Non-binary,62,25-34,East,Mobile App,Budget,PayPal,Loyalty Points,Beauty,40,81.15,0.16,2726.64,1617.26,1109.38,40.7,1633.8,26411,0.274,0.192,81.9,10,Satisfied,4,2023-05-26
+430,Fiona,Robinson,Male,53,65+,South,Mobile App,Standard,Credit Card,Flash Sale,Clothing,34,46.91,0.18,1307.85,908.48,399.37,30.5,3378.86,49920,0.105,0.027,49.6,11,Neutral,3,2023-07-12
+431,Kevin,Lee,Male,45,25-34,South,In-Store,Premium,Debit Card,Loyalty Points,Health,46,358.83,0.09,15020.62,7631.99,7388.63,49.2,2518.5,20500,0.349,0.027,21.5,1,Satisfied,4,2023-12-02
+432,Sam,White,Male,41,55-64,East,In-Store,Budget,Credit Card,Discount,Toys,3,177.29,0.04,510.6,250.18,260.42,51.0,3285.32,44265,0.197,0.004,93.6,14,Very Satisfied,5,2022-05-07
+433,Victor,Martin,Non-binary,67,25-34,East,Catalogue,Wholesale,Debit Card,Flash Sale,Food & Beverage,44,412.85,0.35,11807.51,7030.81,4776.7,40.5,1999.29,14201,0.349,0.076,80.3,1,Satisfied,4,2023-03-18
+434,Wendy,Lewis,Female,62,35-44,West,Online,Wholesale,PayPal,Flash Sale,Food & Beverage,11,421.18,0.04,4447.66,2524.91,1922.75,43.2,3887.45,19273,0.147,0.175,69.8,10,Very Satisfied,5,2023-02-04
+435,Mike,Robinson,Male,45,35-44,East,Mobile App,Standard,PayPal,Discount,Beauty,23,215.7,0.12,4365.77,2405.05,1960.72,44.9,421.37,12693,0.038,0.109,77.1,8,Very Satisfied,5,2023-05-16
+436,Oscar,Taylor,Male,22,18-24,West,Online,Budget,Debit Card,Loyalty Points,Beauty,6,72.53,0.01,430.83,202.15,228.68,53.1,361.46,4337,0.102,0.155,96.6,12,Neutral,3,2022-05-03
+437,Zach,Johnson,Female,62,18-24,East,Catalogue,Budget,Debit Card,BOGO,Books,43,488.59,0.05,19958.9,11653.58,8305.32,41.6,1556.64,6616,0.347,0.073,40.3,9,Neutral,3,2023-04-16
+438,Mike,Garcia,Female,59,25-34,Central,In-Store,Standard,Cash,Flash Sale,Sports,9,392.94,0.21,2793.8,1502.98,1290.82,46.2,1340.81,49537,0.276,0.143,60.4,2,Neutral,3,2022-03-29
+439,Laura,Smith,Female,43,55-64,East,Online,Budget,Cash,BOGO,Automotive,45,34.8,0.06,1472.04,1024.88,447.16,30.4,3859.09,38027,0.316,0.149,89.3,13,Very Dissatisfied,1,2023-11-11
+440,Tina,Thompson,Male,60,25-34,East,Mobile App,Budget,Cash,BOGO,Electronics,2,132.3,0.15,224.91,128.86,96.05,42.7,1825.08,2450,0.073,0.114,48.7,6,Neutral,3,2023-05-06
+441,Sam,Taylor,Male,65,35-44,Central,Mobile App,Budget,Bank Transfer,BOGO,Clothing,21,169.19,0.28,2558.15,1868.25,689.9,27.0,4675.14,3927,0.205,0.135,70.2,5,Very Dissatisfied,1,2023-05-25
+442,Diana,Wilson,Female,67,65+,West,Mobile App,Premium,Cash,Loyalty Points,Electronics,34,329.95,0.3,7852.81,5684.05,2168.76,27.6,2576.19,23403,0.23,0.063,80.7,8,Neutral,3,2022-04-14
+443,George,Taylor,Male,28,55-64,South,Catalogue,Budget,PayPal,Flash Sale,Food & Beverage,7,35.14,0.22,191.86,104.09,87.77,45.7,2871.23,21333,0.231,0.025,23.5,8,Very Satisfied,5,2023-04-04
+444,Zach,White,Male,35,65+,East,In-Store,Wholesale,Debit Card,None,Sports,28,235.15,0.0,6584.2,3847.9,2736.3,41.6,2469.86,34354,0.069,0.048,78.7,4,Very Dissatisfied,1,2023-10-12
+445,Dana,Smith,Female,56,35-44,Central,Mobile App,Standard,PayPal,BOGO,Automotive,36,180.12,0.3,4539.02,2278.09,2260.93,49.8,975.9,38629,0.297,0.188,38.5,2,Satisfied,4,2023-03-26
+446,Nina,Davis,Male,34,65+,Central,In-Store,Budget,Credit Card,Discount,Health,41,242.19,0.35,6454.36,3393.39,3060.97,47.4,597.07,47164,0.185,0.131,38.6,8,Very Dissatisfied,1,2022-10-01
+447,Ivan,Anderson,Female,37,65+,East,Online,Standard,PayPal,Flash Sale,Health,10,444.92,0.08,4093.26,2108.46,1984.8,48.5,381.98,43034,0.245,0.049,66.2,13,Very Dissatisfied,1,2023-12-22
+448,Alice,Smith,Female,45,18-24,West,In-Store,Wholesale,Bank Transfer,Discount,Health,8,119.3,0.29,677.62,332.12,345.5,51.0,4388.93,26699,0.337,0.109,85.9,2,Satisfied,4,2022-10-11
+449,Zach,Davis,Non-binary,61,18-24,West,In-Store,Budget,Cash,BOGO,Automotive,6,71.16,0.1,384.26,214.45,169.81,44.2,2777.78,40317,0.199,0.11,52.4,13,Dissatisfied,2,2023-10-05
+450,Diana,Clark,Male,65,65+,South,Catalogue,Budget,Cash,BOGO,Automotive,5,388.37,0.14,1669.99,1075.73,594.26,35.6,4450.98,13643,0.315,0.149,36.6,9,Very Dissatisfied,1,2023-11-25
+451,Nina,Lewis,Non-binary,68,25-34,Central,In-Store,Standard,PayPal,Flash Sale,Food & Beverage,36,161.04,0.19,4695.93,3205.48,1490.45,31.7,975.64,46379,0.111,0.047,60.2,2,Very Satisfied,5,2022-08-12
+452,Dana,Martinez,Male,45,25-34,South,Catalogue,Premium,Credit Card,Loyalty Points,Food & Beverage,3,306.87,0.4,552.37,295.86,256.51,46.4,3011.52,28692,0.337,0.001,92.5,4,Satisfied,4,2023-02-02
+453,Zach,Garcia,Female,58,45-54,North,Mobile App,Standard,Debit Card,Loyalty Points,Sports,7,257.65,0.19,1460.88,868.46,592.42,40.6,391.62,7446,0.083,0.02,58.3,14,Dissatisfied,2,2022-10-19
+454,Cole,Robinson,Male,38,65+,South,In-Store,Standard,Credit Card,Flash Sale,Sports,47,389.63,0.32,12452.57,7263.31,5189.26,41.7,4518.91,2578,0.08,0.035,97.3,12,Dissatisfied,2,2023-11-20
+455,George,Lewis,Female,32,45-54,Central,Mobile App,Premium,PayPal,Flash Sale,Electronics,21,256.94,0.37,3399.32,1699.82,1699.5,50.0,1839.38,4032,0.217,0.102,90.3,4,Dissatisfied,2,2022-12-07
+456,Kevin,Thompson,Female,54,55-64,East,Catalogue,Premium,PayPal,Discount,Health,21,21.32,0.03,434.29,241.85,192.44,44.3,2531.07,48200,0.333,0.184,6.6,7,Very Dissatisfied,1,2022-01-14
+457,Beth,Garcia,Female,49,25-34,East,Online,Standard,Debit Card,Loyalty Points,Toys,15,411.27,0.31,4256.64,2625.16,1631.48,38.3,1282.73,46003,0.028,0.166,13.7,8,Dissatisfied,2,2023-03-25
+458,Hannah,Davis,Non-binary,44,45-54,East,Mobile App,Premium,PayPal,None,Home & Garden,40,270.07,0.0,10802.8,6467.69,4335.11,40.1,4709.8,38530,0.292,0.142,26.5,14,Satisfied,4,2022-03-26
+459,Aaron,Jackson,Female,58,25-34,North,Online,Budget,Bank Transfer,Flash Sale,Food & Beverage,43,273.87,0.24,8950.07,4564.43,4385.64,49.0,1650.73,42486,0.149,0.174,37.2,7,Very Dissatisfied,1,2023-03-02
+460,Tina,Thomas,Female,46,45-54,South,Mobile App,Wholesale,PayPal,Loyalty Points,Books,42,452.77,0.1,17114.71,11189.97,5924.74,34.6,4916.04,9835,0.039,0.049,22.2,7,Very Dissatisfied,1,2023-07-05
+461,Quinn,Jackson,Male,65,55-64,South,In-Store,Premium,Credit Card,Flash Sale,Sports,22,5.4,0.0,118.8,62.86,55.94,47.1,3525.28,30760,0.056,0.176,22.5,12,Satisfied,4,2022-01-09
+462,Beth,Smith,Female,34,25-34,North,In-Store,Standard,Debit Card,Loyalty Points,Automotive,22,84.95,0.23,1439.05,1027.88,411.17,28.6,644.53,44852,0.235,0.049,64.2,4,Satisfied,4,2022-07-07
+463,Rachel,Harris,Non-binary,49,55-64,North,Mobile App,Wholesale,Cash,Discount,Health,47,496.49,0.17,19368.07,13358.92,6009.15,31.0,63.37,19392,0.109,0.067,6.8,11,Very Dissatisfied,1,2023-03-09
+464,Ethan,Clark,Non-binary,67,65+,South,Online,Budget,Cash,Discount,Sports,8,89.81,0.39,438.27,197.23,241.04,55.0,1685.29,47084,0.113,0.174,31.9,5,Very Dissatisfied,1,2023-03-24
+465,Dana,Walker,Non-binary,50,45-54,Central,Catalogue,Premium,Debit Card,Discount,Books,47,407.91,0.16,16104.29,9236.18,6868.11,42.6,3871.9,10123,0.28,0.151,53.9,6,Neutral,3,2022-01-22
+466,Aaron,Taylor,Female,40,18-24,Central,Online,Standard,Cash,None,Automotive,33,447.32,0.0,14761.56,9748.04,5013.52,34.0,1901.22,38444,0.22,0.106,35.8,5,Dissatisfied,2,2023-08-23
+467,Paula,Anderson,Non-binary,62,65+,North,Catalogue,Standard,Cash,Discount,Sports,16,383.39,0.2,4907.39,3666.44,1240.95,25.3,1891.82,5024,0.153,0.12,44.5,4,Dissatisfied,2,2023-02-18
+468,Beth,Walker,Non-binary,49,55-64,Central,Mobile App,Wholesale,Cash,Flash Sale,Clothing,38,112.88,0.28,3088.4,2018.99,1069.41,34.6,465.62,9665,0.255,0.14,22.1,2,Neutral,3,2022-08-18
+469,Diana,Wilson,Female,59,18-24,North,Mobile App,Premium,Bank Transfer,None,Sports,21,388.08,0.0,8149.68,5891.67,2258.01,27.7,4541.5,21529,0.188,0.171,7.8,3,Satisfied,4,2023-04-16
+470,Rachel,Wilson,Female,22,55-64,West,In-Store,Premium,Credit Card,Discount,Health,37,196.17,0.11,6459.88,3132.78,3327.1,51.5,3480.89,43804,0.164,0.033,59.5,7,Very Satisfied,5,2022-09-03
+471,George,Martinez,Female,38,45-54,Central,Catalogue,Budget,Cash,BOGO,Home & Garden,20,77.12,0.39,940.86,523.46,417.4,44.4,377.88,26398,0.231,0.176,75.9,3,Very Dissatisfied,1,2022-08-25
+472,Laura,Robinson,Male,31,55-64,East,Catalogue,Standard,Debit Card,None,Health,39,204.1,0.0,7959.9,5881.31,2078.59,26.1,3942.7,22364,0.322,0.135,27.7,6,Very Dissatisfied,1,2022-10-28
+473,George,Davis,Female,35,35-44,North,Mobile App,Wholesale,Credit Card,Discount,Clothing,4,109.75,0.2,351.2,160.52,190.68,54.3,3174.12,12226,0.13,0.034,13.3,8,Dissatisfied,2,2023-12-08
+474,Carlos,Jackson,Non-binary,53,18-24,South,Mobile App,Budget,Bank Transfer,BOGO,Automotive,41,293.54,0.38,7461.79,5150.31,2311.48,31.0,1894.76,7285,0.346,0.147,81.2,14,Satisfied,4,2023-03-12
+475,Bob,Jackson,Non-binary,19,45-54,West,In-Store,Wholesale,Debit Card,Loyalty Points,Sports,27,6.46,0.34,115.12,86.27,28.85,25.1,3651.44,14307,0.322,0.176,46.4,9,Dissatisfied,2,2022-10-02
+476,Laura,Wilson,Female,33,55-64,Central,In-Store,Standard,Bank Transfer,Loyalty Points,Automotive,1,72.41,0.35,47.07,32.98,14.09,29.9,4574.62,16011,0.067,0.175,16.3,6,Very Dissatisfied,1,2022-02-24
+477,Dana,Wilson,Male,66,65+,East,Catalogue,Premium,Debit Card,BOGO,Sports,18,379.71,0.36,4374.26,3208.47,1165.79,26.7,101.93,37157,0.094,0.019,34.1,12,Dissatisfied,2,2022-10-26
+478,Fiona,Martin,Non-binary,39,25-34,South,Catalogue,Budget,Cash,Loyalty Points,Sports,26,156.85,0.24,3099.36,1504.87,1594.49,51.4,3707.22,42370,0.242,0.087,71.9,4,Neutral,3,2023-08-05
+479,Cole,Anderson,Female,38,18-24,South,In-Store,Premium,Cash,None,Electronics,16,290.2,0.0,4643.2,3190.23,1452.97,31.3,3550.42,11186,0.067,0.005,59.2,5,Neutral,3,2022-04-04
+480,Xavier,Garcia,Non-binary,24,25-34,South,Catalogue,Premium,Bank Transfer,Loyalty Points,Automotive,6,314.38,0.39,1150.63,791.17,359.46,31.2,2744.5,13425,0.075,0.173,10.5,9,Satisfied,4,2023-11-02
+481,Laura,Johnson,Female,56,55-64,South,Mobile App,Budget,Debit Card,Discount,Automotive,22,408.31,0.11,7994.71,4642.46,3352.25,41.9,4281.66,7046,0.328,0.112,58.0,1,Satisfied,4,2023-04-11
+482,Ethan,Lee,Non-binary,49,35-44,North,Mobile App,Premium,Cash,Discount,Food & Beverage,38,373.62,0.18,11642.0,8427.39,3214.61,27.6,1476.96,17939,0.063,0.075,91.2,14,Dissatisfied,2,2023-06-14
+483,Julia,Johnson,Non-binary,65,25-34,South,Mobile App,Wholesale,Debit Card,BOGO,Toys,4,241.96,0.23,745.24,400.62,344.62,46.2,4869.28,15760,0.114,0.143,45.7,14,Satisfied,4,2022-02-25
+484,Yara,Clark,Female,34,55-64,East,Online,Wholesale,Credit Card,BOGO,Books,28,413.4,0.32,7871.14,3551.77,4319.37,54.9,4223.55,35370,0.071,0.088,97.3,5,Neutral,3,2022-06-23
+485,Diana,Davis,Female,56,45-54,North,In-Store,Budget,Bank Transfer,None,Automotive,17,483.61,0.0,8221.37,4217.55,4003.82,48.7,2911.66,20350,0.34,0.072,66.6,14,Very Satisfied,5,2023-03-14
+486,Uma,Martinez,Non-binary,20,55-64,South,Catalogue,Premium,Debit Card,Flash Sale,Home & Garden,30,455.61,0.11,12164.79,7947.84,4216.95,34.7,1799.34,10425,0.121,0.011,39.6,11,Satisfied,4,2022-06-17
+487,Xavier,Garcia,Male,25,45-54,North,Mobile App,Premium,Cash,None,Toys,12,327.68,0.0,3932.16,1933.25,1998.91,50.8,2214.67,25383,0.236,0.083,30.3,13,Very Satisfied,5,2022-07-14
+488,Alice,Wilson,Non-binary,51,25-34,East,In-Store,Standard,Debit Card,Flash Sale,Automotive,8,406.55,0.06,3057.26,1672.66,1384.6,45.3,3321.85,13995,0.208,0.069,2.8,6,Dissatisfied,2,2022-09-08
+489,Yara,Thompson,Female,53,18-24,Central,Mobile App,Budget,Credit Card,Flash Sale,Food & Beverage,2,174.64,0.1,314.35,141.8,172.55,54.9,4515.66,43043,0.335,0.179,97.9,12,Very Satisfied,5,2022-02-16
+490,Aaron,Thomas,Male,36,35-44,South,Online,Budget,Cash,BOGO,Automotive,50,380.87,0.36,12187.84,5517.76,6670.08,54.7,1441.86,31351,0.066,0.141,20.6,10,Very Satisfied,5,2023-10-27
+491,Wendy,Martin,Non-binary,18,45-54,Central,In-Store,Wholesale,Cash,Loyalty Points,Health,32,146.21,0.15,3976.91,1841.96,2134.95,53.7,834.72,20353,0.276,0.174,65.4,7,Satisfied,4,2023-04-22
+492,Ivan,Martin,Female,21,45-54,Central,In-Store,Standard,Credit Card,Loyalty Points,Beauty,32,140.98,0.0,4511.36,3062.34,1449.02,32.1,4580.91,12466,0.146,0.007,32.7,7,Neutral,3,2022-03-03
+493,Victor,Lee,Female,54,18-24,East,In-Store,Premium,Bank Transfer,Discount,Food & Beverage,12,432.2,0.06,4875.22,2791.2,2084.02,42.7,2136.97,45520,0.332,0.027,67.9,9,Very Dissatisfied,1,2022-04-02
+494,Kevin,Martinez,Male,47,65+,West,In-Store,Standard,Credit Card,Flash Sale,Clothing,12,272.38,0.07,3039.76,2213.93,825.83,27.2,1890.4,24844,0.015,0.137,20.1,5,Dissatisfied,2,2023-01-29
+495,Julia,Anderson,Male,33,18-24,South,Catalogue,Standard,Bank Transfer,None,Food & Beverage,34,256.03,0.0,8705.02,6018.18,2686.84,30.9,4162.75,1930,0.346,0.097,74.3,5,Neutral,3,2022-07-27
+496,Beth,White,Female,34,65+,North,In-Store,Standard,Debit Card,None,Electronics,34,92.41,0.0,3141.94,2081.15,1060.79,33.8,2583.63,30390,0.146,0.149,82.1,2,Dissatisfied,2,2023-05-13
+497,Oscar,Martin,Female,68,18-24,South,In-Store,Wholesale,Bank Transfer,Flash Sale,Clothing,12,338.95,0.01,4026.73,2330.81,1695.92,42.1,1496.18,12998,0.321,0.081,97.5,8,Very Satisfied,5,2023-05-22
+498,Nina,Thompson,Non-binary,50,55-64,East,Catalogue,Standard,Bank Transfer,Flash Sale,Books,49,421.13,0.29,14651.11,8980.47,5670.64,38.7,4867.31,8313,0.178,0.189,85.8,14,Very Satisfied,5,2022-09-25
+499,Mike,Robinson,Female,60,25-34,West,Mobile App,Wholesale,Bank Transfer,BOGO,Home & Garden,13,191.94,0.07,2320.55,1149.06,1171.49,50.5,1712.02,39473,0.251,0.075,16.3,11,Dissatisfied,2,2022-06-19
+500,Carlos,Brown,Non-binary,24,45-54,North,In-Store,Wholesale,Cash,Loyalty Points,Toys,47,359.69,0.09,15383.94,7843.0,7540.94,49.0,378.28,2041,0.017,0.011,62.0,1,Very Dissatisfied,1,2022-01-11
+501,Cole,Thomas,Male,37,65+,North,Mobile App,Standard,Debit Card,BOGO,Sports,32,155.83,0.35,3241.26,1993.28,1247.98,38.5,492.42,37067,0.044,0.03,48.5,3,Very Dissatisfied,1,2022-05-02
+502,Rachel,Brown,Female,30,55-64,North,Online,Wholesale,PayPal,None,Toys,15,372.64,0.0,5589.6,4013.93,1575.67,28.2,2947.37,38843,0.349,0.073,79.7,12,Very Dissatisfied,1,2022-02-28
+503,Laura,Anderson,Female,37,35-44,North,In-Store,Wholesale,Cash,Flash Sale,Home & Garden,10,60.56,0.15,514.76,311.34,203.42,39.5,4412.29,40739,0.034,0.076,13.2,1,Very Dissatisfied,1,2023-11-28
+504,Kevin,Taylor,Male,27,18-24,West,Online,Budget,Bank Transfer,Discount,Clothing,50,349.56,0.07,16254.54,12030.38,4224.16,26.0,3229.78,42228,0.024,0.186,99.8,2,Satisfied,4,2022-06-28
+505,Zach,Lee,Non-binary,48,25-34,Central,Mobile App,Budget,PayPal,None,Beauty,14,77.71,0.0,1087.94,756.2,331.74,30.5,2566.88,9074,0.177,0.066,98.3,11,Satisfied,4,2022-07-09
+506,Laura,Harris,Non-binary,56,55-64,North,Online,Budget,Credit Card,Loyalty Points,Food & Beverage,26,270.95,0.3,4931.29,3466.26,1465.03,29.7,4963.31,21683,0.177,0.027,9.6,12,Satisfied,4,2022-01-13
+507,Aaron,Davis,Male,56,45-54,North,Online,Standard,PayPal,Flash Sale,Electronics,32,480.64,0.39,9382.09,4857.22,4524.87,48.2,1491.43,30581,0.12,0.036,12.5,9,Dissatisfied,2,2022-11-08
+508,Wendy,Anderson,Male,49,65+,Central,In-Store,Wholesale,Debit Card,BOGO,Automotive,5,383.9,0.23,1478.02,914.92,563.1,38.1,1900.89,25598,0.268,0.139,8.8,9,Very Satisfied,5,2022-10-30
+509,Uma,Brown,Female,39,35-44,South,Catalogue,Standard,Credit Card,Loyalty Points,Clothing,46,496.69,0.28,16450.37,10300.19,6150.18,37.4,355.79,12554,0.21,0.127,0.9,11,Neutral,3,2023-12-21
+510,Tina,Robinson,Male,45,25-34,Central,Catalogue,Premium,Bank Transfer,None,Beauty,38,198.01,0.0,7524.38,4755.98,2768.4,36.8,401.42,38772,0.123,0.068,91.5,3,Very Dissatisfied,1,2022-01-10
+511,George,Smith,Non-binary,68,45-54,South,Online,Wholesale,Debit Card,None,Home & Garden,24,334.12,0.0,8018.88,5326.93,2691.95,33.6,1719.66,1379,0.098,0.027,41.9,10,Very Dissatisfied,1,2022-01-16
+512,Rachel,Davis,Female,43,55-64,West,Online,Standard,Debit Card,Discount,Electronics,31,192.74,0.27,4361.71,2687.32,1674.39,38.4,4933.84,33044,0.308,0.077,27.7,2,Very Satisfied,5,2022-10-24
+513,Quinn,Taylor,Male,45,35-44,North,Online,Budget,Debit Card,Flash Sale,Health,39,216.95,0.24,6430.4,3704.73,2725.67,42.4,976.4,40078,0.345,0.068,81.7,13,Neutral,3,2023-02-04
+514,Aaron,Taylor,Non-binary,18,45-54,West,Catalogue,Budget,Bank Transfer,Flash Sale,Home & Garden,15,268.76,0.27,2942.92,1779.25,1163.67,39.5,1981.88,2315,0.192,0.0,88.5,6,Very Satisfied,5,2023-01-04
+515,Carlos,White,Female,31,65+,West,In-Store,Premium,PayPal,Discount,Beauty,20,365.37,0.18,5992.07,3841.55,2150.52,35.9,4499.84,26453,0.151,0.03,73.1,2,Very Dissatisfied,1,2022-09-22
+516,Rachel,Robinson,Male,32,65+,East,Online,Budget,Credit Card,BOGO,Toys,41,186.12,0.08,7020.45,4173.91,2846.54,40.5,4726.47,9091,0.156,0.036,73.7,9,Very Dissatisfied,1,2022-11-27
+517,Kevin,Thompson,Female,57,35-44,West,Online,Premium,Cash,Flash Sale,Food & Beverage,50,300.63,0.16,12626.46,5693.12,6933.34,54.9,2187.23,17776,0.342,0.14,46.2,8,Satisfied,4,2023-04-13
+518,Wendy,Wilson,Non-binary,34,18-24,Central,Mobile App,Wholesale,Credit Card,Discount,Toys,15,226.5,0.19,2751.98,2017.5,734.48,26.7,3587.71,42536,0.132,0.181,78.9,13,Very Satisfied,5,2023-12-16
+519,Cole,Taylor,Male,45,25-34,West,In-Store,Wholesale,Cash,Loyalty Points,Beauty,20,231.14,0.31,3189.73,1925.09,1264.64,39.6,1496.27,15982,0.129,0.139,24.5,4,Very Satisfied,5,2023-03-09
+520,Quinn,Johnson,Non-binary,60,18-24,North,In-Store,Budget,Credit Card,None,Electronics,35,442.92,0.0,15502.2,10600.04,4902.16,31.6,3841.06,20914,0.111,0.084,0.7,10,Satisfied,4,2023-07-24
+521,Uma,Walker,Non-binary,33,25-34,North,Catalogue,Budget,Credit Card,Loyalty Points,Health,27,153.71,0.23,3195.63,2017.75,1177.88,36.9,3055.91,45636,0.136,0.105,2.9,1,Dissatisfied,2,2024-01-01
+522,Hannah,Anderson,Female,60,18-24,North,Online,Standard,PayPal,None,Automotive,21,416.32,0.0,8742.72,5918.48,2824.24,32.3,2361.02,5196,0.311,0.127,88.3,14,Dissatisfied,2,2023-11-30
+523,Cole,Anderson,Male,63,18-24,North,Mobile App,Premium,Bank Transfer,Loyalty Points,Health,7,178.45,0.22,974.34,492.42,481.92,49.5,3561.05,9699,0.23,0.087,61.2,6,Satisfied,4,2023-12-31
+524,Quinn,Lee,Non-binary,52,25-34,East,Online,Budget,Bank Transfer,Loyalty Points,Electronics,36,412.1,0.16,12461.9,8493.99,3967.91,31.8,4036.65,41367,0.343,0.134,10.5,13,Satisfied,4,2022-10-01
+525,Oscar,Garcia,Female,50,65+,South,Online,Budget,Debit Card,None,Books,8,53.36,0.0,426.88,284.22,142.66,33.4,4664.76,42269,0.073,0.005,21.0,8,Satisfied,4,2022-04-26
+526,Ethan,Taylor,Male,68,18-24,West,Catalogue,Standard,PayPal,Loyalty Points,Home & Garden,1,275.9,0.13,240.03,112.74,127.29,53.0,1133.39,33414,0.221,0.044,96.2,6,Very Dissatisfied,1,2023-04-07
+527,Zach,Smith,Male,23,55-64,South,Mobile App,Budget,Cash,Flash Sale,Beauty,42,276.71,0.23,8948.8,6328.75,2620.05,29.3,4698.46,2660,0.142,0.147,78.2,3,Neutral,3,2022-11-02
+528,Tina,Clark,Female,48,45-54,West,Online,Premium,PayPal,Flash Sale,Automotive,49,198.16,0.04,9321.45,5018.4,4303.05,46.2,3751.98,3556,0.129,0.095,6.3,2,Dissatisfied,2,2022-06-17
+529,Quinn,Smith,Female,63,35-44,South,Catalogue,Budget,Debit Card,BOGO,Beauty,14,208.15,0.18,2389.56,1143.35,1246.21,52.2,3230.23,49864,0.021,0.11,80.5,7,Very Dissatisfied,1,2023-09-16
+530,Dana,Thompson,Non-binary,66,45-54,South,Catalogue,Premium,Debit Card,Flash Sale,Food & Beverage,9,213.36,0.36,1228.95,593.81,635.14,51.7,1770.64,21153,0.276,0.021,39.8,9,Very Satisfied,5,2022-06-07
+531,Mike,Lee,Non-binary,31,45-54,South,Mobile App,Budget,Debit Card,BOGO,Toys,32,447.89,0.14,12325.93,8871.08,3454.85,28.0,2129.53,16292,0.191,0.078,78.3,9,Very Dissatisfied,1,2023-10-08
+532,Dana,Jackson,Male,68,35-44,West,In-Store,Wholesale,Cash,BOGO,Toys,12,247.16,0.34,1957.51,1289.92,667.59,34.1,4394.06,11166,0.082,0.108,64.1,9,Dissatisfied,2,2022-07-22
+533,Dana,Brown,Male,28,45-54,East,Online,Wholesale,Debit Card,None,Home & Garden,8,79.0,0.0,632.0,414.92,217.08,34.3,3099.7,33134,0.312,0.117,90.9,12,Dissatisfied,2,2023-11-16
+534,Laura,Jackson,Non-binary,47,65+,North,Catalogue,Standard,Credit Card,Discount,Electronics,50,287.08,0.18,11770.28,8308.58,3461.7,29.4,1806.89,36789,0.188,0.041,14.8,6,Neutral,3,2022-01-15
+535,Fiona,Thompson,Non-binary,62,25-34,Central,In-Store,Wholesale,Credit Card,Flash Sale,Beauty,25,441.71,0.07,10269.76,4810.9,5458.86,53.2,1616.12,8113,0.243,0.041,57.9,2,Very Satisfied,5,2023-01-03
+536,Dana,Jackson,Non-binary,66,65+,West,In-Store,Premium,Bank Transfer,Flash Sale,Automotive,45,65.89,0.16,2490.64,1790.45,700.19,28.1,526.08,35156,0.293,0.046,22.2,5,Very Satisfied,5,2023-01-12
+537,Victor,Johnson,Non-binary,42,65+,West,Online,Wholesale,Bank Transfer,Loyalty Points,Food & Beverage,46,28.22,0.32,882.72,622.7,260.02,29.5,1532.7,28994,0.243,0.181,5.6,10,Neutral,3,2023-02-05
+538,Diana,Jackson,Non-binary,25,25-34,North,Mobile App,Budget,PayPal,Flash Sale,Beauty,32,282.18,0.15,7675.3,5640.45,2034.85,26.5,2890.18,40607,0.265,0.049,18.7,7,Neutral,3,2023-05-08
+539,Alice,Wilson,Male,60,65+,North,Online,Premium,Cash,Loyalty Points,Electronics,19,18.63,0.13,307.95,160.05,147.9,48.0,2108.32,42703,0.196,0.059,78.3,2,Very Dissatisfied,1,2022-07-03
+540,Uma,Garcia,Male,67,35-44,West,In-Store,Premium,PayPal,Flash Sale,Sports,40,162.59,0.13,5658.13,3831.4,1826.73,32.3,4797.59,46796,0.156,0.179,43.0,1,Very Satisfied,5,2022-09-04
+541,Aaron,Thompson,Female,26,35-44,North,In-Store,Premium,PayPal,None,Clothing,13,184.34,0.0,2396.42,1429.61,966.81,40.3,3470.8,16874,0.253,0.072,88.4,13,Very Satisfied,5,2022-09-17
+542,Victor,Johnson,Non-binary,35,45-54,Central,In-Store,Premium,Cash,Flash Sale,Sports,12,343.35,0.26,3048.95,1920.05,1128.9,37.0,2997.75,9859,0.345,0.012,27.7,13,Neutral,3,2023-07-17
+543,Bob,Garcia,Non-binary,26,25-34,Central,Mobile App,Standard,PayPal,None,Automotive,45,279.04,0.0,12556.8,8535.83,4020.97,32.0,798.65,37933,0.24,0.024,38.7,6,Very Satisfied,5,2023-10-17
+544,Diana,Robinson,Female,40,45-54,North,In-Store,Wholesale,Credit Card,Flash Sale,Automotive,14,109.57,0.11,1365.24,933.18,432.06,31.6,2389.79,30453,0.193,0.094,85.7,12,Satisfied,4,2022-05-10
+545,Ivan,Martin,Non-binary,44,45-54,East,Mobile App,Premium,PayPal,Loyalty Points,Food & Beverage,25,338.66,0.18,6942.53,3420.44,3522.09,50.7,1447.57,30845,0.104,0.193,21.4,12,Neutral,3,2022-03-20
+546,Kevin,Johnson,Female,65,35-44,South,Catalogue,Wholesale,Cash,None,Electronics,40,76.57,0.0,3062.8,1952.21,1110.59,36.3,4867.71,49877,0.142,0.021,34.2,11,Satisfied,4,2023-03-03
+547,Uma,Brown,Non-binary,58,18-24,East,Online,Standard,Bank Transfer,None,Automotive,15,312.73,0.0,4690.95,2836.22,1854.73,39.5,2629.29,28103,0.24,0.035,31.0,9,Very Dissatisfied,1,2022-04-22
+548,Paula,Lewis,Female,60,35-44,East,Online,Standard,Bank Transfer,None,Health,20,466.57,0.0,9331.4,4453.55,4877.85,52.3,3993.14,23736,0.155,0.106,52.9,4,Neutral,3,2022-10-23
+549,Paula,Thomas,Female,61,65+,South,Online,Premium,PayPal,Loyalty Points,Home & Garden,4,69.31,0.01,274.47,174.63,99.84,36.4,4877.07,36094,0.165,0.002,36.0,9,Satisfied,4,2022-08-03
+550,Laura,Smith,Female,21,35-44,Central,In-Store,Premium,Debit Card,Loyalty Points,Electronics,46,102.91,0.03,4591.84,2576.23,2015.61,43.9,253.88,21645,0.291,0.111,7.7,10,Very Satisfied,5,2022-01-08
+551,Laura,Garcia,Female,21,35-44,West,Catalogue,Standard,PayPal,Loyalty Points,Books,46,339.02,0.21,12319.99,9051.55,3268.44,26.5,1884.14,10975,0.132,0.076,64.4,10,Very Satisfied,5,2022-10-12
+552,Aaron,Davis,Male,56,65+,West,Mobile App,Standard,Bank Transfer,Flash Sale,Health,24,341.88,0.28,5907.69,3554.98,2352.71,39.8,4342.31,49731,0.078,0.061,27.9,13,Very Satisfied,5,2022-11-02
+553,Yara,Smith,Non-binary,50,18-24,Central,Mobile App,Wholesale,Bank Transfer,Discount,Food & Beverage,18,301.96,0.03,5272.22,2820.99,2451.23,46.5,321.85,43938,0.061,0.084,64.3,13,Very Dissatisfied,1,2023-05-27
+554,Cole,Lee,Male,19,18-24,West,Online,Standard,Cash,Flash Sale,Sports,13,194.46,0.11,2249.9,1154.73,1095.17,48.7,3545.61,36106,0.29,0.05,77.5,8,Very Dissatisfied,1,2023-08-04
+555,Paula,Martinez,Male,55,35-44,Central,Catalogue,Budget,Cash,Flash Sale,Health,37,51.31,0.28,1366.9,892.21,474.69,34.7,3299.7,18665,0.067,0.149,69.4,12,Dissatisfied,2,2022-02-14
+556,Wendy,White,Male,55,55-64,East,Mobile App,Standard,Debit Card,Flash Sale,Home & Garden,10,385.73,0.01,3818.73,2661.82,1156.91,30.3,2579.88,1733,0.338,0.028,88.6,13,Neutral,3,2023-04-01
+557,Kevin,Garcia,Non-binary,61,45-54,Central,Online,Wholesale,Cash,Flash Sale,Sports,3,472.22,0.04,1359.99,960.09,399.9,29.4,3047.59,17733,0.162,0.036,88.7,6,Satisfied,4,2023-05-30
+558,Nina,Walker,Non-binary,26,25-34,North,Catalogue,Standard,Bank Transfer,None,Beauty,22,26.31,0.0,578.82,362.28,216.54,37.4,1838.98,26881,0.112,0.092,78.5,13,Very Satisfied,5,2023-12-03
+559,Paula,Lee,Male,69,18-24,North,Online,Standard,Bank Transfer,Loyalty Points,Electronics,36,214.44,0.07,7179.45,3608.42,3571.03,49.7,3031.25,20613,0.226,0.034,57.3,5,Very Satisfied,5,2022-03-20
+560,Rachel,Martin,Female,37,25-34,East,In-Store,Wholesale,Bank Transfer,Discount,Home & Garden,33,349.97,0.09,10509.6,4903.78,5605.82,53.3,1785.17,44664,0.101,0.083,5.9,6,Neutral,3,2022-04-30
+561,Xavier,Harris,Female,63,25-34,Central,In-Store,Standard,Bank Transfer,Loyalty Points,Beauty,8,237.66,0.13,1654.11,1149.67,504.44,30.5,1824.36,29934,0.193,0.198,57.3,14,Neutral,3,2022-08-09
+562,Sam,Anderson,Female,56,35-44,South,In-Store,Wholesale,Bank Transfer,BOGO,Health,5,483.41,0.19,1957.81,1213.92,743.89,38.0,4582.02,29239,0.337,0.019,99.6,1,Neutral,3,2022-09-30
+563,Carlos,Thompson,Female,51,18-24,West,Online,Wholesale,PayPal,None,Food & Beverage,38,52.57,0.0,1997.66,1056.6,941.06,47.1,1999.8,42689,0.217,0.003,89.4,12,Very Satisfied,5,2023-01-15
+564,Victor,Thomas,Male,18,18-24,Central,Catalogue,Premium,Bank Transfer,Flash Sale,Clothing,27,320.51,0.35,5624.95,3459.84,2165.11,38.5,646.46,30424,0.19,0.035,31.6,4,Neutral,3,2023-07-23
+565,Fiona,Thompson,Non-binary,60,65+,Central,Catalogue,Premium,Bank Transfer,BOGO,Health,43,400.77,0.24,13097.16,9414.43,3682.73,28.1,3664.13,28228,0.12,0.116,21.7,1,Very Dissatisfied,1,2022-08-29
+566,Victor,Anderson,Male,59,35-44,South,Mobile App,Budget,Credit Card,Discount,Books,26,380.79,0.33,6633.36,3179.1,3454.26,52.1,1355.62,8213,0.016,0.014,35.5,8,Very Satisfied,5,2022-05-19
+567,Ethan,Smith,Non-binary,62,45-54,West,Online,Standard,PayPal,Loyalty Points,Health,26,396.15,0.22,8033.92,5372.05,2661.87,33.1,157.56,15751,0.21,0.019,77.2,7,Dissatisfied,2,2023-04-29
+568,George,Brown,Female,35,65+,East,Mobile App,Premium,Debit Card,Discount,Home & Garden,23,495.88,0.35,7413.41,5310.67,2102.74,28.4,1357.6,46152,0.112,0.147,97.9,4,Very Satisfied,5,2022-09-29
+569,Aaron,Brown,Non-binary,59,18-24,West,Catalogue,Standard,Credit Card,BOGO,Books,12,321.76,0.37,2432.51,1694.09,738.42,30.4,4081.6,44257,0.228,0.132,75.1,5,Very Satisfied,5,2022-01-17
+570,Cole,Jackson,Male,47,55-64,East,Mobile App,Wholesale,Debit Card,Loyalty Points,Home & Garden,21,290.82,0.23,4702.56,2123.44,2579.12,54.8,4393.36,43273,0.265,0.085,65.4,14,Very Dissatisfied,1,2022-07-17
+571,Victor,Anderson,Male,67,45-54,South,Catalogue,Budget,Cash,Loyalty Points,Automotive,45,492.15,0.27,16167.13,9193.51,6973.62,43.1,3154.78,37561,0.042,0.055,76.2,12,Satisfied,4,2022-07-08
+572,Dana,Harris,Male,20,18-24,East,In-Store,Budget,Bank Transfer,Flash Sale,Toys,33,192.25,0.21,5011.96,2552.83,2459.13,49.1,1736.24,30942,0.138,0.065,28.6,12,Satisfied,4,2022-05-03
+573,Hannah,Jackson,Male,37,65+,East,Online,Budget,PayPal,None,Clothing,12,475.68,0.0,5708.16,3253.81,2454.35,43.0,4417.67,15326,0.228,0.144,93.7,8,Dissatisfied,2,2023-11-17
+574,Mike,Brown,Male,41,45-54,West,In-Store,Budget,PayPal,None,Books,21,232.66,0.0,4885.86,2763.64,2122.22,43.4,755.71,20553,0.101,0.012,84.3,5,Dissatisfied,2,2023-03-13
+575,Zach,White,Non-binary,46,55-64,East,Catalogue,Premium,Bank Transfer,None,Clothing,26,352.78,0.0,9172.28,4579.82,4592.46,50.1,4506.57,15022,0.101,0.166,18.6,7,Neutral,3,2023-02-16
+576,Ethan,Martin,Male,36,65+,South,Mobile App,Budget,Cash,Discount,Food & Beverage,29,165.7,0.35,3123.44,1446.24,1677.2,53.7,1723.66,5163,0.066,0.102,58.9,10,Dissatisfied,2,2022-01-14
+577,Quinn,Jackson,Non-binary,28,25-34,West,In-Store,Wholesale,Debit Card,Discount,Automotive,8,223.75,0.17,1485.7,771.04,714.66,48.1,1736.43,32921,0.35,0.098,59.9,9,Neutral,3,2023-12-05
+578,George,Davis,Non-binary,45,45-54,South,Mobile App,Budget,Credit Card,BOGO,Toys,1,281.43,0.19,227.96,128.65,99.31,43.6,335.31,17089,0.053,0.029,21.3,12,Very Dissatisfied,1,2023-02-01
+579,Hannah,Thomas,Female,43,25-34,North,Catalogue,Premium,Credit Card,Flash Sale,Electronics,25,33.54,0.18,687.57,402.13,285.44,41.5,2276.28,29472,0.286,0.052,66.9,11,Very Satisfied,5,2022-08-25
+580,Zach,White,Non-binary,42,55-64,East,Online,Standard,PayPal,None,Toys,6,132.84,0.0,797.04,566.93,230.11,28.9,1867.13,26084,0.236,0.073,61.5,14,Dissatisfied,2,2022-03-15
+581,Aaron,Martin,Female,55,18-24,North,Online,Standard,Debit Card,BOGO,Automotive,18,72.91,0.12,1154.89,681.71,473.18,41.0,3835.99,232,0.207,0.144,17.6,10,Dissatisfied,2,2023-07-31
+582,Bob,White,Female,53,18-24,East,In-Store,Standard,Bank Transfer,None,Health,34,340.9,0.0,11590.6,8173.85,3416.75,29.5,4622.0,37476,0.156,0.067,23.4,12,Very Satisfied,5,2023-03-20
+583,Hannah,Wilson,Non-binary,20,18-24,East,Mobile App,Budget,PayPal,None,Sports,7,42.11,0.0,294.77,177.32,117.45,39.8,3760.98,39160,0.098,0.153,48.8,6,Dissatisfied,2,2023-01-21
+584,Victor,Davis,Male,19,55-64,West,In-Store,Budget,Bank Transfer,Discount,Health,29,163.24,0.14,4071.21,2780.0,1291.21,31.7,4956.98,30033,0.322,0.078,14.8,10,Satisfied,4,2022-11-22
+585,Paula,Martin,Male,70,35-44,North,Catalogue,Premium,PayPal,Flash Sale,Home & Garden,35,446.89,0.27,11418.04,6542.71,4875.33,42.7,3255.4,32942,0.274,0.088,74.1,10,Dissatisfied,2,2022-10-18
+586,Uma,Lee,Female,37,18-24,South,In-Store,Budget,Cash,Flash Sale,Food & Beverage,3,286.2,0.04,824.26,544.27,279.99,34.0,4316.96,9416,0.255,0.152,94.4,2,Very Dissatisfied,1,2023-05-10
+587,Beth,Martinez,Male,66,35-44,South,Mobile App,Premium,Cash,BOGO,Home & Garden,38,157.69,0.03,5812.45,4037.41,1775.04,30.5,592.56,13924,0.326,0.181,16.3,4,Neutral,3,2022-10-31
+588,George,Clark,Female,39,25-34,West,In-Store,Budget,Credit Card,None,Food & Beverage,32,391.49,0.0,12527.68,8695.05,3832.63,30.6,487.27,45093,0.013,0.143,26.6,7,Very Dissatisfied,1,2023-01-02
+589,Laura,Lewis,Non-binary,69,55-64,Central,Mobile App,Premium,Bank Transfer,BOGO,Automotive,29,5.55,0.14,138.42,71.28,67.14,48.5,2198.02,31251,0.286,0.114,69.4,13,Satisfied,4,2022-05-05
+590,Hannah,Davis,Male,39,55-64,Central,Mobile App,Budget,PayPal,Flash Sale,Sports,22,195.94,0.09,3922.72,2737.02,1185.7,30.2,2909.24,21904,0.014,0.011,80.0,6,Satisfied,4,2022-03-22
+591,Fiona,Taylor,Female,40,45-54,Central,Catalogue,Budget,Bank Transfer,None,Beauty,23,350.46,0.0,8060.58,5217.13,2843.45,35.3,753.63,32547,0.186,0.199,53.1,7,Satisfied,4,2022-11-06
+592,Quinn,Johnson,Female,58,45-54,South,Mobile App,Premium,Bank Transfer,Discount,Health,6,150.39,0.25,676.75,441.07,235.68,34.8,774.03,17014,0.262,0.19,64.8,4,Satisfied,4,2023-04-19
+593,Dana,Lee,Non-binary,41,35-44,Central,Online,Standard,Debit Card,BOGO,Sports,12,307.19,0.37,2322.36,1734.8,587.56,25.3,1678.14,27819,0.279,0.061,53.6,12,Very Satisfied,5,2022-09-08
+594,Nina,Martin,Male,68,18-24,West,In-Store,Budget,Debit Card,Loyalty Points,Food & Beverage,44,496.57,0.27,15949.83,9276.96,6672.87,41.8,2850.53,14140,0.139,0.089,88.5,8,Dissatisfied,2,2022-06-14
+595,George,Harris,Non-binary,53,65+,North,Catalogue,Standard,Cash,Flash Sale,Food & Beverage,28,286.5,0.29,5695.62,2921.0,2774.62,48.7,993.13,9459,0.239,0.045,67.4,3,Satisfied,4,2023-01-11
+596,Ivan,Taylor,Male,59,35-44,Central,Online,Premium,PayPal,BOGO,Automotive,36,492.52,0.4,10638.43,6156.74,4481.69,42.1,1860.42,650,0.306,0.147,87.7,11,Dissatisfied,2,2023-04-06
+597,Hannah,Martin,Non-binary,53,45-54,North,Online,Standard,PayPal,None,Books,23,375.25,0.0,8630.75,6048.59,2582.16,29.9,2221.29,13950,0.119,0.099,49.8,3,Very Satisfied,5,2022-11-24
+598,Quinn,Lewis,Male,44,18-24,North,Mobile App,Wholesale,Cash,Loyalty Points,Food & Beverage,14,233.57,0.28,2354.39,1281.97,1072.42,45.5,3312.46,4108,0.07,0.15,11.0,11,Satisfied,4,2022-01-06
+599,Tina,Anderson,Female,33,55-64,North,Mobile App,Standard,Credit Card,Flash Sale,Health,35,361.47,0.02,12398.42,6279.96,6118.46,49.3,1543.68,24419,0.228,0.157,52.2,7,Very Dissatisfied,1,2022-08-27
+600,Aaron,Johnson,Non-binary,49,65+,South,Catalogue,Standard,Cash,Loyalty Points,Toys,35,346.69,0.07,11284.76,7138.22,4146.54,36.7,1693.07,933,0.193,0.067,98.3,13,Very Dissatisfied,1,2022-09-08
