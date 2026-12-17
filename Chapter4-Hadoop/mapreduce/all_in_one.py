@@ -1,7 +1,7 @@
 """All MapReduce patterns from the Hadoop slides in one file.
 
 Usage:  python all_in_one.py <job> <input file(s)>
-Jobs:   count, average, max, topn, filter, distinct, binning, inverted_index,
+Jobs:   count, average, maxmin, topn, filter, distinct, binning, inverted_index,
         sorting, inner_join, left_join, right_join, full_join
 Example: python all_in_one.py count fb_live_thailand.csv
          python all_in_one.py inner_join fb_live_thailand2.csv fb_live_thailand3.csv
@@ -55,7 +55,7 @@ class MapReduceAverage(MRJob):
 
 
 # ------------------------------------------------------------- Max/Min
-class MapReduceMax(MRJob):
+class MapReduceMaxMin(MRJob):
     def mapper(self, _, line):
         data = line.split(',')
         if data[1].strip() == 'status_type':  # Skip the header row
@@ -67,12 +67,15 @@ class MapReduceMax(MRJob):
     def reducer_count(self, key, values):
         yield key[0], (sum(values), key[1])  # Count each status type per year
 
-    def reducer_max(self, key, values):
-        yield key, max(values)  # Maximum count of status type per year
+    def reducer_max_min(self, key, values):
+        # Both come from the same list: a separate min step after the max step
+        # would only see the max (one value per year) and just return it again.
+        values = list(values)
+        yield key, {'max': max(values), 'min': min(values)}  # (count, status type) per year
 
-    def steps(self):  # Run reducer_count first, then reducer_max
+    def steps(self):  # Run reducer_count first, then reducer_max_min
         return [MRStep(mapper=self.mapper, reducer=self.reducer_count),
-                MRStep(reducer=self.reducer_max)]
+                MRStep(reducer=self.reducer_max_min)]
 
 
 # --------------------------------------------------------------- Top-N
@@ -235,7 +238,7 @@ class MapReduceFullOuterJoin(JoinBase):  # All of both files
 
 # ------------------------------------------------------------ Selector
 JOBS = {
-    'count': MapReduceCount, 'average': MapReduceAverage, 'max': MapReduceMax,
+    'count': MapReduceCount, 'average': MapReduceAverage, 'maxmin': MapReduceMaxMin,
     'topn': MapReduceTopN, 'filter': MapReduceFilter, 'distinct': MapReduceDistinct,
     'binning': MapReduceBinning, 'inverted_index': MapReduceInvertedIndex,
     'sorting': MapReduceSorting, 'inner_join': MapReduceInnerJoin,
